@@ -6,35 +6,41 @@
 <title>AI智能镜 · 师范生试讲教态测评教研平台</title>
 <style>
 /* ============================================================
-   设计令牌：雾霾青蓝主色 + 暖杏橙辅助 + 极浅米白底
+   设计令牌：果冻活力（青柠绿主色 + 珊瑚橙跳色 + 汽水蓝 / 柠檬黄）
+   四维度各分一色：S青柠绿 / I汽水蓝 / L珊瑚橙 / T柠檬黄 / M葡萄紫
    ============================================================ */
 :root{
-  --bg:#F7F5F1;
-  --bg-soft:#FBF9F6;
-  --ink:#2E3A45;
-  --ink-2:#5B6B76;
-  --ink-3:#8B99A3;
-  --ink-4:#AEB9C1;
-  --mist:#8FAAB8;
-  --mist-mid:#7E9AAC;
-  --mist-deep:#5F8298;
-  --mist-soft:#EAF0F3;
-  --mist-line:#D8E2E8;
-  --apricot:#E8A87C;
-  --apricot-deep:#D68F5D;
-  --apricot-soft:#FBEDE3;
-  --apricot-line:#F0D6C2;
-  --ok:#7FAE8F;
-  --warn:#D9A05B;
-  --bad:#C98B7E;
-  --card:rgba(255,255,255,.74);
+  --bg:#F2FBFF;
+  --bg-soft:#F7FCFF;
+  --ink:#173B4A;
+  --ink-2:#45697A;
+  --ink-3:#7C9AA6;
+  --ink-4:#A6C0CC;
+  --mist:#38C976;
+  --mist-mid:#2FB86C;
+  --mist-deep:#1E9B58;
+  --mist-soft:#E6FAF0;
+  --mist-line:#C7EEDB;
+  --apricot:#FF786B;
+  --apricot-deep:#F26355;
+  --apricot-soft:#FFECE9;
+  --apricot-line:#FFD2CB;
+  --ok:#38C976;
+  --warn:#F5A623;
+  --bad:#FF786B;
+  --dim-S:#38C976;
+  --dim-I:#3EBFF5;
+  --dim-L:#FF786B;
+  --dim-T:#F5B73B;
+  --dim-M:#A78BFA;
+  --card:rgba(255,255,255,.82);
   --card-solid:#FFFFFF;
-  --line:#EBE6DF;
+  --line:#D8EEF7;
   --radius:16px;
   --radius-sm:10px;
-  --shadow:0 10px 30px rgba(105,128,145,.10);
-  --shadow-sm:0 2px 10px rgba(105,128,145,.07);
-  --shadow-lg:0 18px 48px rgba(90,115,132,.16);
+  --shadow:0 10px 30px rgba(31,155,88,.10);
+  --shadow-sm:0 2px 10px rgba(31,155,88,.07);
+  --shadow-lg:0 18px 48px rgba(31,155,88,.16);
   --ease:cubic-bezier(.4,0,.2,1);
 }
 
@@ -53,22 +59,22 @@ body{
 body::before{
   content:'';position:fixed;inset:0;z-index:0;pointer-events:none;
   background:
-    radial-gradient(760px 460px at 12% -6%, rgba(143,170,184,.16), transparent 62%),
-    radial-gradient(620px 420px at 92% 4%, rgba(232,168,124,.10), transparent 60%),
-    radial-gradient(900px 620px at 50% 108%, rgba(143,170,184,.10), transparent 66%);
+    radial-gradient(760px 460px at 12% -6%, rgba(56,201,118,.14), transparent 62%),
+    radial-gradient(620px 420px at 92% 4%, rgba(255,120,107,.11), transparent 60%),
+    radial-gradient(900px 620px at 50% 108%, rgba(62,191,245,.11), transparent 66%);
 }
 h1,h2,h3,h4{color:var(--ink);font-weight:600;letter-spacing:.2px}
 button{font-family:inherit;cursor:pointer;border:none;background:none;color:inherit}
 input,select{font-family:inherit;font-size:13px;color:var(--ink)}
 ::-webkit-scrollbar{width:9px;height:9px}
-::-webkit-scrollbar-thumb{background:#D5DCE1;border-radius:9px}
-::-webkit-scrollbar-thumb:hover{background:#C3CDD4}
+::-webkit-scrollbar-thumb{background:#BCE3D1;border-radius:9px}
+::-webkit-scrollbar-thumb:hover{background:#9FD6BC}
 ::-webkit-scrollbar-track{background:transparent}
 
 /* ===================== 顶部栏 ===================== */
 .topbar{
   position:sticky;top:0;z-index:60;
-  background:rgba(251,249,246,.82);
+  background:rgba(242,251,255,.86);
   backdrop-filter:blur(14px) saturate(1.1);
   -webkit-backdrop-filter:blur(14px) saturate(1.1);
   border-bottom:1px solid var(--line);
@@ -178,12 +184,12 @@ input,select{font-family:inherit;font-size:13px;color:var(--ink)}
 }
 .btn svg{width:14px;height:14px}
 .btn-primary{
-  background:linear-gradient(135deg,var(--apricot),var(--apricot-deep));
-  color:#fff;box-shadow:0 6px 16px rgba(214,143,93,.26);font-weight:500;
+  background:linear-gradient(135deg,var(--mist),var(--mist-mid));
+  color:#fff;box-shadow:0 6px 16px rgba(56,201,118,.28);font-weight:500;
 }
-.btn-primary:hover{transform:translateY(-1px);box-shadow:0 10px 22px rgba(214,143,93,.32)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(56,201,118,.36)}
 .btn-mist{background:var(--mist-soft);color:var(--mist-deep);border-color:var(--mist-line)}
-.btn-mist:hover{background:#DDE7EC;transform:translateY(-1px)}
+.btn-mist:hover{background:#D3F5E2;transform:translateY(-1px)}
 .btn-ghost{background:rgba(255,255,255,.7);color:var(--ink-2);border-color:var(--line)}
 .btn-ghost:hover{background:#fff;border-color:var(--mist-line);transform:translateY(-1px)}
 .btn:disabled{opacity:.45;cursor:not-allowed;transform:none!important;box-shadow:none}
@@ -318,11 +324,29 @@ input,select{font-family:inherit;font-size:13px;color:var(--ink)}
 .dc-right{text-align:right;flex:0 0 auto}
 .dc-score{font-size:22px;font-weight:600;color:var(--ink);line-height:1.1}
 .dc-score small{font-size:11px;color:var(--ink-4);font-weight:400}
-.dc-lv{font-size:10.5px;padding:2px 8px;border-radius:999px;margin-top:3px;display:inline-block}
+/* 维度总分环形进度条（第 1 层） */
+.dc-ring-wrap{position:relative;width:52px;height:52px;flex:0 0 52px}
+.dc-ring{width:52px;height:52px;transform:rotate(-90deg)}
+.dc-ring-num{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;
+  font-size:14px;font-weight:700;color:var(--ink)}
+.dc-lv{font-size:10.5px;padding:2px 8px;border-radius:999px;margin-top:3px;display:inline-block;white-space:nowrap}
+/* 子指标明细表（第 2 层） */
+.sd-table{margin-top:8px;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.sdt-h,.sdt-r{display:grid;grid-template-columns:1.7fr 1fr .7fr .55fr .6fr .5fr;gap:4px;
+  align-items:center;padding:6px 9px;font-size:10.5px}
+.sdt-h{background:#F7F8F8;color:var(--ink-4);font-weight:500}
+.sdt-r{border-top:1px solid #F2F0EC;color:var(--ink-2)}
+.sdt-r span{text-align:center}
+.sdt-r span:first-child{text-align:left}
+.sdt-code{font-weight:600;color:var(--mist-deep)}
+.sdt-loss{color:#E85D50;font-weight:600}
+.sdt-fix{background:#FBF8F5}
+.sdt-dot{display:inline-block;width:8px;height:8px;border-radius:50%}
+.sdt-dot.good{background:#7FAF8F}.sdt-dot.warn{background:#E8B26B}.sdt-dot.bad{background:#CF8E80}
 .lv-ex{background:rgba(127,174,143,.14);color:#5E8C71}
 .lv-gd{background:rgba(143,170,184,.18);color:var(--mist-deep)}
 .lv-ps{background:rgba(217,160,91,.14);color:#B58145}
-.lv-wk{background:rgba(201,139,126,.14);color:#B07262}
+.lv-wk{background:rgba(201,139,126,.14);color:#E85D50}
 .lv-na{background:#F1F2F2;color:var(--ink-4)}
 .dc-bar{height:4px;background:#EFF1F2;margin:0 18px;border-radius:4px;overflow:hidden}
 .dc-bar i{display:block;height:100%;width:0;border-radius:4px;transition:width 1.2s var(--ease)}
@@ -533,9 +557,253 @@ input,select{font-family:inherit;font-size:13px;color:var(--ink)}
   .data-panel{display:none}
   .drawer{width:100%}
 }
+
+/* ============================================================
+   第 2 轮：手机壳容器 + 5 视图 + 底部 Tab Bar + 引导/登录/档案
+   （沿用雾霾青蓝配色，不动设计令牌，配色在第 5 批统一换薄荷青）
+   ============================================================ */
+body{background:#ECE8E1}
+.app{position:relative;max-width:520px;margin:0 auto;min-height:100vh;background:var(--bg);
+  box-shadow:0 0 0 1px rgba(105,128,145,.12),0 18px 60px rgba(90,115,132,.16);overflow:hidden}
+@media(max-width:560px){body{background:var(--bg)}.app{max-width:100%;box-shadow:none}}
+.app .topbar{position:sticky;top:0}
+.app .tb-inner{padding:12px 16px;gap:10px}
+.app .brand-mark{width:34px;height:34px;flex:0 0 34px;font-size:15px;border-radius:10px}
+.app .brand-txt h1{font-size:14px}
+.app .brand-txt p{font-size:10px}
+.app .privacy{display:none}
+.app .ver-switch{padding:3px 4px 3px 9px;gap:6px}
+.app .vs-label{font-size:10px}
+.app .vs-opts button{font-size:10px;padding:3px 8px}
+.app .wrap{padding:16px 14px 96px}
+.app .sec{margin-top:20px}
+.app .video-grid{grid-template-columns:1fr;gap:14px}
+.app .hist-grid{grid-template-columns:1fr}
+.app .dim-grid{grid-template-columns:1fr;gap:12px}
+.app .sec-head{align-items:flex-start}
+.app .sec-head h2{font-size:15px}
+.app .sec-head .sub{font-size:11px}
+
+/* 头像按钮 */
+.usr-avatar{width:32px;height:32px;border-radius:50%;flex:0 0 32px;display:flex;align-items:center;justify-content:center;
+  background:linear-gradient(145deg,var(--mist-mid),var(--mist-deep));color:#fff;font-size:13px;font-weight:600;
+  box-shadow:0 3px 10px rgba(95,130,152,.24);cursor:pointer;border:2px solid #fff}
+.usr-avatar.guest{background:linear-gradient(145deg,#C3CCD3,#A6B4BE)}
+
+/* 视图切换 + 转场 */
+.aim-view{display:none}
+.aim-view.on{display:block;animation:aimSlide .28s cubic-bezier(.22,1,.36,1) both}
+@keyframes aimSlide{from{opacity:0;transform:translateX(14px)}to{opacity:1;transform:translateX(0)}}
+@media(prefers-reduced-motion:reduce){.aim-view.on{animation:none}.aim-view,.btn,.dim-card{transition:none!important}}
+
+/* 底部 Tab Bar */
+.tabbar{position:fixed;left:50%;bottom:0;transform:translateX(-50%);width:min(520px,100vw);z-index:90;
+  background:rgba(251,249,246,.92);backdrop-filter:blur(16px) saturate(1.1);-webkit-backdrop-filter:blur(16px) saturate(1.1);
+  border-top:1px solid var(--line);display:flex;justify-content:space-around;align-items:stretch;
+  padding:6px 4px calc(6px + env(safe-area-inset-bottom,0px));box-shadow:0 -6px 24px rgba(105,128,145,.08)}
+.tabbar button{position:relative;flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;
+  padding:5px 2px;color:var(--ink-3);font-size:10.5px;transition:color .24s var(--ease)}
+.tabbar button svg{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.tabbar button .dot{position:absolute;top:-6px;left:50%;transform:translateX(-50%);width:18px;height:3px;border-radius:3px;
+  background:var(--mist-deep);opacity:0;transition:opacity .24s var(--ease)}
+.tabbar button.on{color:var(--mist-deep);font-weight:600}
+.tabbar button.on .dot{opacity:1}
+.tabbar button.on svg .fillable{fill:var(--mist-soft);stroke:var(--mist-deep)}
+
+/* 首页 */
+.home-hd{display:flex;align-items:center;justify-content:space-between;margin-bottom:4px}
+.home-hd .hi{font-size:19px;font-weight:600;color:var(--ink)}
+.home-hd .hi small{display:block;font-size:11.5px;color:var(--ink-3);font-weight:400;margin-top:2px}
+.home-hd .hv{font-size:11px;color:var(--mist-deep);background:var(--mist-soft);padding:4px 10px;border-radius:999px}
+.home-hero{margin-top:14px;padding:18px;border-radius:var(--radius);color:#fff;
+  background:linear-gradient(135deg,var(--mist-mid),var(--mist-deep));box-shadow:var(--shadow);position:relative;overflow:hidden}
+.home-hero::after{content:'';position:absolute;right:-30px;top:-30px;width:150px;height:150px;border-radius:50%;
+  background:rgba(255,255,255,.08)}
+.home-hero .hero-tag{font-size:10.5px;letter-spacing:1.4px;opacity:.85}
+.home-hero h3{color:#fff;font-size:17px;margin:6px 0 4px}
+.home-hero p{font-size:11.5px;opacity:.88;line-height:1.6}
+.home-hero .btn{background:#fff;color:var(--mist-deep);margin-top:14px;border:none;font-weight:600}
+.home-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:14px}
+.home-stat{background:var(--card-solid);border-radius:14px;padding:13px 10px;text-align:center;box-shadow:var(--shadow-sm)}
+.home-stat b{display:block;font-size:22px;color:var(--ink);line-height:1.2}
+.home-stat span{font-size:10.5px;color:var(--ink-3)}
+.home-card{margin-top:14px;padding:16px}
+.home-card h3{font-size:13.5px;margin-bottom:10px;display:flex;align-items:center;justify-content:space-between}
+.home-card h3 .more{font-size:11px;color:var(--mist-deep);font-weight:400;cursor:pointer}
+.home-empty{padding:22px 12px;text-align:center;color:var(--ink-3);font-size:12px;line-height:1.8}
+.home-empty .em-ico{font-size:26px;opacity:.5;margin-bottom:6px}
+.hm-score{display:flex;align-items:center;gap:14px}
+.hm-score .ring{width:78px;height:78px;flex:0 0 78px;position:relative}
+.hm-score .ring svg{transform:rotate(-90deg)}
+.hm-score .ring b{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:22px;color:var(--ink)}
+.hm-score .info{flex:1;min-width:0}
+.hm-score .info .t{font-size:12.5px;font-weight:600;color:var(--ink)}
+.hm-score .info .d{font-size:11px;color:var(--ink-3);margin-top:2px}
+.hm-score .info .tags{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}
+.hm-score .info .tags span{font-size:10px;padding:2px 7px;border-radius:6px;background:var(--mist-soft);color:var(--mist-deep)}
+.home-motto{margin-top:12px;padding:12px 14px;border-radius:12px;background:var(--apricot-soft);color:var(--apricot-deep);font-size:12px;line-height:1.7}
+.home-rec{margin-top:14px;padding:14px 16px}
+.home-rec .rec-row{display:flex;align-items:center;gap:10px;padding:7px 0;border-bottom:1px dashed var(--line);font-size:12px}
+.home-rec .rec-row:last-child{border-bottom:0}
+.home-rec .rec-row .tag{font-size:10px;padding:2px 7px;border-radius:6px;background:var(--mist-soft);color:var(--mist-deep);flex:0 0 auto}
+
+/* 我的页：档案 / 目标 / 版本 / 退出 */
+.profile-card{padding:16px;display:flex;align-items:center;gap:13px}
+.profile-card .av{width:48px;height:48px;border-radius:50%;flex:0 0 48px;display:flex;align-items:center;justify-content:center;
+  background:linear-gradient(145deg,var(--mist-mid),var(--mist-deep));color:#fff;font-size:19px;font-weight:600}
+.profile-card .nm{font-size:15px;font-weight:600;color:var(--ink)}
+.profile-card .sub{font-size:11px;color:var(--ink-3);margin-top:2px}
+.mine-card{margin-top:14px;padding:16px}
+.mine-card h3{font-size:13.5px;margin-bottom:12px;display:flex;align-items:center;justify-content:space-between}
+.mine-card h3 .hint{font-size:10.5px;color:var(--ink-4);font-weight:400}
+.field{margin-bottom:11px}
+.field label{display:block;font-size:11.5px;color:var(--ink-3);margin-bottom:4px}
+.field input,.field select{width:100%;padding:8px 11px;border:1px solid var(--mist-line);border-radius:10px;
+  background:var(--bg-soft);color:var(--ink);font-size:13px;outline:none;transition:border-color .2s}
+.field input:focus,.field select:focus{border-color:var(--mist-mid)}
+.field-row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.ver-mine{display:flex;gap:6px;background:var(--mist-soft);padding:4px;border-radius:12px}
+.ver-mine button{flex:1;font-size:12px;padding:7px 4px;border-radius:9px;color:var(--ink-3)}
+.ver-mine button.on{background:#fff;color:var(--mist-deep);font-weight:600;box-shadow:0 1px 6px rgba(95,130,152,.14)}
+.mine-logout{margin-top:14px;width:100%;justify-content:center}
+
+/* 历史筛选条 */
+.hist-filter{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px}
+.hist-filter button{font-size:11px;padding:5px 10px;border-radius:999px;background:rgba(255,255,255,.7);
+  border:1px solid var(--line);color:var(--ink-3);transition:all .2s}
+.hist-filter button.on{background:var(--mist-deep);border-color:var(--mist-deep);color:#fff}
+.hist-filter .ftip{font-size:10.5px;color:var(--ink-4);margin-left:auto;align-self:center}
+
+/* 引导页 / 登录注册页 */
+.onboard,.authview{position:fixed;inset:0;z-index:1100;display:none;align-items:center;justify-content:center;
+  background:var(--bg);padding:24px}
+.onboard.show,.authview.show{display:flex;animation:aimFade .3s var(--ease) both}
+@keyframes aimFade{from{opacity:0}to{opacity:1}}
+.onboard-in,.auth-in{width:100%;max-width:400px;text-align:center}
+.ob-mark{width:78px;height:78px;margin:0 auto 18px;border-radius:22px;display:flex;align-items:center;justify-content:center;
+  font-size:34px;color:#fff;background:linear-gradient(145deg,var(--mist-mid),var(--mist-deep));
+  box-shadow:0 14px 34px rgba(95,130,152,.3)}
+.ob-title{font-size:24px;color:var(--ink);letter-spacing:.5px}
+.ob-slogan{font-size:13px;color:var(--ink-3);margin-top:8px;line-height:1.8}
+.ob-feats{display:flex;justify-content:center;gap:8px;flex-wrap:wrap;margin:22px 0}
+.ob-feats span{font-size:11px;padding:6px 12px;border-radius:999px;background:var(--card-solid);
+  color:var(--mist-deep);box-shadow:var(--shadow-sm)}
+.ob-cta{width:100%;justify-content:center;padding:13px;font-size:14px;border-radius:999px}
+.ob-priv{font-size:10.5px;color:var(--ink-4);margin-top:14px;line-height:1.6}
+.auth-card{background:var(--card-solid);border-radius:20px;padding:22px 20px;box-shadow:var(--shadow);text-align:left}
+.auth-card h2{font-size:19px;text-align:center;margin-bottom:4px}
+.auth-card .asub{font-size:11.5px;color:var(--ink-3);text-align:center;margin-bottom:18px}
+.auth-tabs{display:flex;background:var(--mist-soft);padding:4px;border-radius:12px;margin-bottom:16px}
+.auth-tabs button{flex:1;font-size:12.5px;padding:7px;border-radius:9px;color:var(--ink-3)}
+.auth-tabs button.on{background:#fff;color:var(--mist-deep);font-weight:600;box-shadow:0 1px 6px rgba(95,130,152,.14)}
+.auth-err{font-size:11.5px;color:var(--bad);min-height:16px;margin-bottom:6px}
+.auth-submit{width:100%;justify-content:center;padding:12px;font-size:14px;border-radius:999px;margin-top:4px}
+.auth-guest{width:100%;justify-content:center;margin-top:10px;font-size:12.5px}
+.auth-note{font-size:10.5px;color:var(--ink-4);text-align:center;margin-top:14px;line-height:1.6}
+
+/* 场次详情弹窗 */
+.detail-mask{position:fixed;inset:0;z-index:1050;background:rgba(46,58,69,.34);backdrop-filter:blur(3px);
+  display:none;align-items:center;justify-content:center;padding:18px}
+.detail-mask.show{display:flex}
+.detail-box{width:100%;max-width:400px;max-height:82vh;overflow:auto;background:var(--card-solid);
+  border-radius:18px;box-shadow:var(--shadow-lg);padding:18px}
+.detail-box h3{font-size:15px;margin-bottom:4px}
+.detail-box .dsub{font-size:11px;color:var(--ink-3);margin-bottom:14px}
+.detail-grid{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-bottom:14px}
+.detail-cell{background:var(--bg-soft);border-radius:11px;padding:10px 12px}
+.detail-cell span{font-size:10.5px;color:var(--ink-3);display:block}
+.detail-cell b{font-size:19px;color:var(--ink)}
+.detail-box .dt-sec{font-size:11.5px;color:var(--ink-3);margin:10px 0 6px;font-weight:600}
+.detail-box .dt-tags{display:flex;gap:6px;flex-wrap:wrap}
+.detail-box .dt-tags span{font-size:10.5px;padding:3px 9px;border-radius:7px;background:var(--apricot-soft);color:var(--apricot-deep)}
+
+/* ?debug=1 算分自测页 */
+.dbg-page{position:fixed;inset:0;z-index:9999;background:#eef3f6;overflow:auto;padding:26px 16px 60px;font-family:inherit;color:var(--ink-1,#2F4858)}
+.dbg-page[hidden]{display:none}
+.dbg-wrap{max-width:960px;margin:0 auto}
+.dbg-hd{display:flex;flex-wrap:wrap;align-items:center;gap:12px;justify-content:space-between;margin-bottom:16px}
+.dbg-hd h2{margin:0;font-size:20px;letter-spacing:.3px}
+.dbg-hd .dbg-sub{font-size:12px;color:var(--ink-4,#7A8C99);margin-top:4px}
+.dbg-btns{display:flex;gap:8px;flex-wrap:wrap}
+.dbg-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(440px,1fr));gap:14px}
+.dbg-card{background:#fff;border-radius:16px;box-shadow:0 6px 20px rgba(47,72,88,.08);padding:16px 18px}
+.dbg-card h3{margin:0 0 10px;font-size:15px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #eef2f5;padding-bottom:8px}
+.dbg-card h3 .dbg-score{font-size:20px;font-weight:700}
+.dbg-row{display:grid;grid-template-columns:1fr 100px 84px 84px;gap:8px;align-items:center;padding:6px 0;font-size:12px;border-bottom:1px dashed #eef2f5}
+.dbg-row:last-child{border-bottom:0}
+.dbg-row .dbg-nm{color:var(--ink-2,#4a6273)}
+.dbg-row input,.dbg-row select{width:100%;padding:5px 7px;border:1px solid #d7e2e8;border-radius:8px;font-size:12px;background:#fbfdfe;color:inherit}
+.dbg-row .dbg-tier{text-align:right;font-weight:600}
+.dbg-row .dbg-gap{text-align:right;color:#E85D50}
+.dbg-fix{display:grid;grid-template-columns:1fr 130px 84px;gap:8px;align-items:center;padding:6px 0;font-size:12px;color:var(--ink-2,#4a6273)}
+.dbg-fix .dbg-delta{text-align:right;font-weight:600;color:#E85D50}
+.dbg-total{background:#fff;border-radius:16px;box-shadow:0 6px 20px rgba(47,72,88,.08);padding:16px 18px;margin-top:14px;display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+.dbg-total .big{font-size:38px;font-weight:700;letter-spacing:-1px}
+.dbg-total .lv{padding:4px 12px;border-radius:999px;font-size:13px;font-weight:600}
+.dbg-total .formula{font-size:12px;color:var(--ink-4,#7A8C99);margin-left:auto}
+.dbg-note{font-size:11px;color:var(--ink-4,#7A8C99);margin-top:12px;line-height:1.7}
+
+/* ============================================================
+   第 3 轮：果冻活力动效 + 小柠陪伴卡片 + 四维度对比
+   ============================================================ */
+@keyframes jellyPop{0%{transform:scale(1)}30%{transform:scale(.93)}60%{transform:scale(1.04)}100%{transform:scale(1)}}
+@keyframes petBreathe{0%,100%{transform:scale(1,1)}50%{transform:scale(1.03,.97)}}
+@keyframes petBlink{0%,45%,55%,100%{transform:scaleY(1)}50%{transform:scaleY(.1)}}
+@keyframes petHop{0%,100%{transform:translateY(0)}35%{transform:translateY(-12px)}70%{transform:translateY(0)}}
+@keyframes petPop{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+@keyframes cardRise{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.btn:active:not(:disabled){animation:jellyPop .32s cubic-bezier(.34,1.56,.64,1)}
+.aim-view.on .card,.aim-view.on .home-hd,.aim-view.on .home-stats,.aim-view.on .home-motto{animation:cardRise .42s ease both}
+.aim-view.on .card:nth-child(2){animation-delay:.05s}
+.aim-view.on .card:nth-child(3){animation-delay:.1s}
+.aim-view.on .card:nth-child(4){animation-delay:.15s}
+#ringProg,#homeLastRing{transition:stroke-dashoffset .95s cubic-bezier(.22,1,.36,1)}
+.sc-num b{font-variant-numeric:tabular-nums}
+
+/* 小柠陪伴卡 */
+.pet-card{background:linear-gradient(135deg,#E6FAF0,#E4F5FF);border:1px solid #C7EEDB;border-radius:var(--radius);
+  padding:14px 16px;margin-top:14px;display:flex;align-items:center;gap:14px;box-shadow:var(--shadow-sm);position:relative;overflow:hidden}
+.pet-card::after{content:'';position:absolute;right:-26px;bottom:-34px;width:110px;height:110px;border-radius:50%;background:rgba(255,210,90,.18)}
+.pet-avatar{width:84px;height:84px;flex:0 0 84px;cursor:pointer;position:relative;z-index:1}
+.pet-avatar:active{animation:jellyPop .34s cubic-bezier(.34,1.56,.64,1)}
+.pet-body{transform-origin:center bottom;animation:petBreathe 2.6s ease-in-out infinite}
+.pet-eye{transform-origin:center;animation:petBlink 4.2s infinite}
+.pet-hop{animation:petHop .55s cubic-bezier(.34,1.56,.64,1)}
+.pet-info{flex:1;min-width:0;position:relative;z-index:1}
+.pet-bubble{background:#FFF0D6;color:#8A5600;border-radius:13px;padding:9px 12px;font-size:12px;line-height:1.55;transition:background .3s,color .3s}
+.pet-pop{animation:petPop .3s ease both}
+.pet-foot{display:flex;align-items:center;gap:8px;margin-top:7px}
+.pet-name{font-size:11px;color:var(--mist-deep);font-weight:600}
+.pet-streak{font-size:10px;color:#B96A00;background:#FFF0D6;padding:2px 8px;border-radius:999px}
+.pet-rename{font-size:10.5px;color:var(--ink-3);border:0.5px solid var(--mist-line);background:rgba(255,255,255,.7);padding:2px 8px;border-radius:999px;cursor:pointer}
+.pet-rename:hover{color:var(--mist-deep);background:#fff}
+.pet-stars{transition:opacity .3s}
+/* 报告页小柠回应条 */
+.report-pet{display:none;align-items:center;gap:12px;background:linear-gradient(135deg,#E6FAF0,#FFF5DC);
+  border:1px solid #C7EEDB;border-radius:var(--radius);padding:12px 16px;margin:0 0 18px}
+.report-pet.show{display:flex;animation:petPop .45s ease both}
+.report-pet .rp-ico{font-size:26px;flex:0 0 auto}
+.report-pet .rp-txt{font-size:12.5px;color:var(--ink);line-height:1.6}
+/* 四维度对比图 */
+.dim-compare-mode{display:flex;gap:6px}
+.dim-compare-mode button{font-size:10.5px;padding:3px 9px;border-radius:999px;border:0.5px solid var(--mist-line);color:var(--ink-3);background:rgba(255,255,255,.7)}
+.dim-compare-mode button.on{background:var(--mist);color:#fff;border-color:var(--mist)}
+.dim-compare-svg{width:100%;height:auto;display:block}
+/* 底部 Tab 滑动胶囊 */
+.tabbar button .dot{transition:width .32s cubic-bezier(.34,1.56,.64,1),background .3s}
+.tabbar button.on .dot{width:26px;background:linear-gradient(90deg,var(--mist),var(--dim-I))}
+/* 尊重减少动态效果 */
+@media (prefers-reduced-motion: reduce){
+  *,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important}
+  .pet-body,.pet-eye{animation:none!important}
+}
 </style>
+
+<script src="js/config.js"></script>
+<script src="js/scoring.js"></script>
 </head>
 <body>
+<div class="app" id="app">
 
 <header class="topbar">
   <div class="tb-inner">
@@ -543,7 +811,7 @@ input,select{font-family:inherit;font-size:13px;color:var(--ink)}
       <div class="brand-mark">镜</div>
       <div class="brand-txt">
         <h1>AI智能镜 · 师范生教态测评教研平台</h1>
-        <p>小学教育专业 · 10 分钟无生试讲 · 五维教态智能诊断与成长追踪</p>
+        <p>小学教育专业 · 10 分钟无生试讲 · 四维行为评分与训练改进度追踪</p>
       </div>
     </div>
     <div class="tb-right">
@@ -551,6 +819,7 @@ input,select{font-family:inherit;font-size:13px;color:var(--ink)}
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
         所有视频与音频数据均在本地处理，绝不外传
       </div>
+      <div class="usr-avatar" id="userAvatar" title="学员">游</div>
       <div class="ver-switch" title="内测阶段默认启用温和引导版本">
         <span class="vs-label">话术版本</span>
         <div class="vs-opts" id="verOpts">
@@ -565,6 +834,68 @@ input,select{font-family:inherit;font-size:13px;color:var(--ink)}
 
 <main class="wrap">
 
+  <!-- ============ 视图：首页 ============ -->
+  <section class="aim-view on" id="view-home" data-view="home">
+    <div class="home-hd">
+      <div class="hi" id="homeHi"><span id="homeHiName">你好，同学</span><small id="homeSub">小学教育专业 · 无生试讲训练</small></div>
+      <div class="hv" id="homeGoal">日常试讲</div>
+    </div>
+    <div class="pet-card" id="petCard">
+      <div class="pet-avatar" id="petSvgWrap" title="点一下小柠">
+        <svg id="petSvg" width="84" height="84" viewBox="0 0 120 118" role="img" aria-label="果冻小精灵小柠">
+          <ellipse cx="60" cy="108" rx="34" ry="6" fill="#C6ECDC"/>
+          <g class="pet-body">
+            <ellipse cx="60" cy="62" rx="40" ry="42" fill="#5AD48E"/>
+            <ellipse cx="60" cy="66" rx="34" ry="34" fill="#3CCB7E"/>
+            <ellipse cx="72" cy="40" rx="10" ry="6" fill="#A9EEC8" transform="rotate(-25 72 40)"/>
+            <ellipse cx="60" cy="22" rx="7" ry="12" fill="#2A9D5C" transform="rotate(-18 60 22)"/>
+            <ellipse cx="70" cy="24" rx="6" ry="10" fill="#38B86D" transform="rotate(28 70 24)"/>
+            <ellipse cx="43" cy="72" rx="7" ry="4" fill="#FFB3A8"/>
+            <ellipse cx="77" cy="72" rx="7" ry="4" fill="#FFB3A8"/>
+            <g class="pet-eye"><circle cx="48" cy="58" r="4.5" fill="#173B4A"/><circle cx="72" cy="58" r="4.5" fill="#173B4A"/></g>
+            <circle cx="49.5" cy="56.5" r="1.5" fill="#fff"/><circle cx="73.5" cy="56.5" r="1.5" fill="#fff"/>
+            <path id="petMouth" d="M54 70 Q60 76 66 70" fill="none" stroke="#173B4A" stroke-width="2.6" stroke-linecap="round"/>
+            <g id="petStars" class="pet-stars" opacity="0">
+              <path d="M22 34 l2 5 5 2 -5 2 -2 5 -2 -5 -5 -2 5 -2z" fill="#FFD25A"/>
+              <path d="M98 30 l2 5 5 2 -5 2 -2 5 -2 -5 -5 -2 5 -2z" fill="#FF786B"/>
+              <circle cx="96" cy="60" r="3" fill="#3EBFF5"/>
+            </g>
+          </g>
+        </svg>
+      </div>
+      <div class="pet-info">
+        <div class="pet-bubble" id="petBubble">今天还没开口练呢，来试讲一小段，我坐第一排听着～</div>
+        <div class="pet-foot">
+          <span class="pet-name" id="petNameLbl">小柠 · 你的陪练搭子</span>
+          <span class="pet-streak" id="petStreak"></span>
+          <button class="pet-rename" id="petRename">改名字</button>
+        </div>
+      </div>
+    </div>
+    <div class="home-hero">
+      <div class="hero-tag">今 日 训 练</div>
+      <h3>把讲台，练成自己的节奏</h3>
+      <p>上传一段 10 分钟无生试讲视频，或开启 AI 智能镜实时训练；系统按四张评分表逐档取分，生成带时间戳的改进建议。</p>
+      <button class="btn btn-sm" id="homeStartBtn">开始今日训练 →</button>
+    </div>
+    <div class="home-stats">
+      <div class="home-stat"><b id="statCount">0</b><span>累计测评</span></div>
+      <div class="home-stat"><b id="statWeek">0</b><span>本周训练天数</span></div>
+      <div class="home-stat"><b id="statAvg">--</b><span>平均得分</span></div>
+    </div>
+    <div class="card home-card">
+      <h3><span>最近一次得分卡</span><span class="more" id="homeLastMore">查看报告 ›</span></h3>
+      <div id="homeLast"></div>
+    </div>
+    <div class="home-motto" id="homeMotto">成长寄语 · 从一次 10 分钟无生试讲开始，让每一次表达都被看见。</div>
+    <div class="card home-rec">
+      <h3><span>为你推荐的对标课例</span><span class="more" id="homeRecMore">名师专区 ›</span></h3>
+      <div id="homeRec"></div>
+    </div>
+  </section>
+
+  <!-- ============ 视图：测评 ============ -->
+  <section class="aim-view" id="view-measure" data-view="measure">
   <!-- ============ 视频 & 总分 ============ -->
   <section class="video-grid">
 
@@ -647,17 +978,29 @@ input,select{font-family:inherit;font-size:13px;color:var(--ink)}
         <div class="sc-num"><b id="totalScore">--</b><span>综合测评总分</span></div>
       </div>
       <div class="sc-tag" id="totalTag">等待测评</div>
-      <div class="sc-note" id="totalNote">载入试讲视频后点击「开始 AI 测评」，系统将按五维教态细则逐帧分析</div>
+      <div class="sc-note" id="totalNote">载入试讲视频后点击「开始 AI 测评」，系统将按面部神态 / 教学交互 / 肢体手势 / 躯体姿态四项细则逐帧分析</div>
       <div class="sc-bars" id="scBars"></div>
       <div class="sc-detail" id="scDetail"></div>
     </div>
   </section>
 
-  <!-- ============ 五维评价维度 ============ -->
+  </section>
+
+  <!-- ============ 视图：报告 ============ -->
+  <section class="aim-view" id="view-report" data-view="report">
+
+  <div class="report-pet" id="reportPetCard">
+    <div class="rp-ico">
+      <svg width="46" height="46" viewBox="0 0 120 118" role="img" aria-label="小柠"><ellipse cx="60" cy="62" rx="40" ry="42" fill="#5AD48E"/><ellipse cx="60" cy="66" rx="34" ry="34" fill="#3CCB7E"/><ellipse cx="60" cy="22" rx="7" ry="12" fill="#2A9D5C" transform="rotate(-18 60 22)"/><ellipse cx="43" cy="72" rx="7" ry="4" fill="#FFB3A8"/><ellipse cx="77" cy="72" rx="7" ry="4" fill="#FFB3A8"/><circle cx="48" cy="58" r="4.5" fill="#173B4A"/><circle cx="72" cy="58" r="4.5" fill="#173B4A"/><path d="M54 70 Q60 76 66 70" fill="none" stroke="#173B4A" stroke-width="2.6" stroke-linecap="round"/></svg>
+    </div>
+    <div class="rp-txt" id="reportPetSay">小柠会结合这次得分，给你一句贴合练情况的回应～</div>
+  </div>
+
+  <!-- ============ 四大评分维度 + 训练改进度 ============ -->
   <section class="sec">
     <div class="sec-head">
-      <h2>五大评价维度</h2>
-      <span class="sub">点击卡片展开查看子维度指标、原始信号与 AI 评语；鼠标悬停可查看详情</span>
+      <h2>四大评分维度 · 训练改进度</h2>
+      <span class="sub">点击卡片展开查看子指标明细表、AI 原始信号、时间戳评语、改进建议与名师对标；综合分 = 前四维等权平均</span>
     </div>
     <div class="dim-grid" id="dimGrid"></div>
   </section>
@@ -675,6 +1018,11 @@ input,select{font-family:inherit;font-size:13px;color:var(--ink)}
     </div>
   </section>
 
+  </section>
+
+  <!-- ============ 视图：成长 ============ -->
+  <section class="aim-view" id="view-growth" data-view="growth">
+
   <!-- ============ 训练记录 & 趋势 ============ -->
   <section class="sec">
     <div class="sec-head">
@@ -690,6 +1038,15 @@ input,select{font-family:inherit;font-size:13px;color:var(--ink)}
             <button class="mini-btn" id="clearBtn">清空档案</button>
           </span>
         </h3>
+        <div class="hist-filter" id="histFilter">
+          <button data-f="all" class="on">全部</button>
+          <button data-f="S">面部神态</button>
+          <button data-f="I">教学交互</button>
+          <button data-f="L">肢体手势</button>
+          <button data-f="T">躯体姿态</button>
+          <button data-f="warn">有待改进</button>
+          <span class="ftip">按维度筛选</span>
+        </div>
         <div class="hist-list" id="histList"></div>
       </div>
       <div class="card hist-card">
@@ -697,7 +1054,55 @@ input,select{font-family:inherit;font-size:13px;color:var(--ink)}
         <div class="trend-box"><svg class="trend-svg" id="trendSvg" viewBox="0 0 320 210" preserveAspectRatio="none"></svg></div>
       </div>
     </div>
+    <div class="card" style="margin-top:14px">
+      <h3><span>四维度得分对比</span>
+        <span class="dim-compare-mode" id="dimCompareMode">
+          <button data-m="last" class="on">最近一次</button>
+          <button data-m="avg">历史平均</button>
+        </span>
+      </h3>
+      <div style="display:flex;align-items:center;gap:8px;font-size:11px;color:var(--ink-4);margin-bottom:6px">
+        <span id="dimCompareTip"></span>
+        <span style="display:flex;gap:10px;margin-left:auto">
+          <i style="width:8px;height:8px;border-radius:3px;background:#38C976;display:inline-block"></i>S
+          <i style="width:8px;height:8px;border-radius:3px;background:#3EBFF5;display:inline-block"></i>I
+          <i style="width:8px;height:8px;border-radius:3px;background:#FF786B;display:inline-block"></i>L
+          <i style="width:8px;height:8px;border-radius:3px;background:#F5B73B;display:inline-block"></i>T
+        </span>
+      </div>
+      <svg class="dim-compare-svg" id="dimCompareSvg" viewBox="0 0 320 176"></svg>
+    </div>
   </section>
+
+  </section>
+
+  <!-- ============ 视图：我的 ============ -->
+  <section class="aim-view" id="view-mine" data-view="mine">
+    <div class="card profile-card">
+      <div class="av" id="mineAv">游</div>
+      <div><div class="nm" id="mineName">游客学员</div><div class="sub" id="mineSub">本地学员</div></div>
+    </div>
+    <div class="card mine-card">
+      <h3><span>学员档案</span><span class="hint">影响首页对标课例推荐</span></h3>
+      <div class="field-row">
+        <div class="field"><label>姓名</label><input id="pfName" type="text" placeholder="姓名"></div>
+        <div class="field"><label>年级</label><input id="pfGrade" type="text" placeholder="如 大三"></div>
+      </div>
+      <div class="field-row">
+        <div class="field"><label>学校</label><input id="pfSchool" type="text" placeholder="所在院校"></div>
+        <div class="field"><label>专业</label><input id="pfMajor" type="text" placeholder="如 小学教育"></div>
+      </div>
+      <div class="field"><label>训练目标</label>
+        <select id="pfGoal"><option>日常试讲</option><option>教资面试</option><option>师范生技能大赛</option><option>求职面试</option></select>
+      </div>
+      <button class="btn btn-mist btn-sm" id="pfSave" style="justify-content:center">保存档案</button>
+    </div>
+    <div class="card mine-card">
+      <h3><span>话术版本</span><span class="hint">内测默认温和引导</span></h3>
+      <div class="ver-mine" id="verOptsMine">
+        <button data-v="0">简洁</button><button data-v="1" class="on">温和引导</button><button data-v="2">鼓励</button>
+      </div>
+    </div>
 
   <!-- ============ 阈值后台 ============ -->
   <section class="sec admin">
@@ -710,9 +1115,10 @@ input,select{font-family:inherit;font-size:13px;color:var(--ink)}
         </summary>
         <div class="admin-body">
           <p style="font-size:11.5px;color:var(--ink-3);margin-top:12px">
-            用于结合教法教师意见迭代校准识别判定标准；调整后需重新测评生效。当前为 <b style="color:var(--ink-2)">0 分起评</b> 模式：
-            鼓励类行为按持续占比阶梯加分，核心硬性不良行为按区间梯度高权重扣分，无保底分。
-            <b style="color:var(--apricot-deep)">最低有效试讲时长</b> 以下的视频将直接终止打分、不出总分。
+            依据四张评分表设定识别判定阈值，结合教法教师意见校准；调整后需重新测评生效。四维采用
+            <b style="color:var(--ink-2)">区间梯度取档</b>（按实测值落入哪一档直接取档位分，连续取档不叠加扣分），
+            修正项只对已得档位分扣减；<b style="color:var(--apricot-deep)">最低有效试讲时长</b> 以下的视频将直接终止打分、不出总分。
+            综合教态得分 = 面部神态 / 教学交互 / 肢体手势 / 躯体姿态四项等权平均，训练改进度不计入总分。
           </p>
           <div class="th-grid" id="thGrid"></div>
           <div style="display:flex;gap:10px;margin-top:16px;flex-wrap:wrap">
@@ -724,11 +1130,31 @@ input,select{font-family:inherit;font-size:13px;color:var(--ink)}
     </div>
   </section>
 
+    <button class="btn btn-ghost mine-logout" id="mineLogout">退出登录</button>
+  </section>
+
   <div class="foot">
-    <span>AI智能镜 · 师范生教态训练系统 ｜ 大创赛项目 Demo</span>
-    <span>依据：教师资格面试评分标准 · 田家炳杯竞赛标准 · 特级教师课例库</span>
+    <span>AI智能镜 · 师范生教态自主训练系统 ｜ 大创赛项目 Demo</span>
+    <span>依据：面部神态 / 教学交互 / 肢体手势 / 躯体姿态稳定性四张评分表 · 教学深层共情、价值引导、情感感召等由教师人工评价，系统不计分</span>
   </div>
 </main>
+
+<!-- ==================== 底部 Tab Bar ==================== -->
+<nav class="tabbar" id="tabBar">
+  <button data-view="home" class="on"><span class="dot"></span>
+    <svg viewBox="0 0 24 24"><path class="fillable" d="M3 10.5L12 3l9 7.5V20a1 1 0 01-1 1h-5v-6H9v6H4a1 1 0 01-1-1z"/></svg><span>首页</span></button>
+  <button data-view="measure"><span class="dot"></span>
+    <svg viewBox="0 0 24 24"><rect class="fillable" x="3" y="5" width="18" height="14" rx="2"/><circle cx="12" cy="12" r="3"/></svg><span>测评</span></button>
+  <button data-view="report"><span class="dot"></span>
+    <svg viewBox="0 0 24 24"><path class="fillable" d="M5 3h10l4 4v14H5z"/><path d="M9 13h6M9 17h6"/></svg><span>报告</span></button>
+  <button data-view="growth"><span class="dot"></span>
+    <svg viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg><span>成长</span></button>
+  <button data-view="mine"><span class="dot"></span>
+    <svg viewBox="0 0 24 24"><circle class="fillable" cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0116 0"/></svg><span>我的</span></button>
+</nav>
+
+<!-- 退出登录按钮（我的视图尾部注入） -->
+
 
 <!-- 实时数据面板（可拖拽，全页范围） -->
 <div class="data-panel" id="dataPanel">
@@ -774,10 +1200,67 @@ input,select{font-family:inherit;font-size:13px;color:var(--ink)}
 
 <div class="toast" id="toast"></div>
 
+<!-- ==================== 引导页 ==================== -->
+<div class="onboard" id="onboard">
+  <div class="onboard-in">
+    <div class="ob-mark">镜</div>
+    <div class="ob-title">AI 智能镜</div>
+    <div class="ob-slogan">师范生教态自主训练系统<br>让每一次 10 分钟无生试讲，都有据可依、有迹可循</div>
+    <div class="ob-feats"><span>四维行为评分</span><span>时间戳评语</span><span>名师对标</span><span>成长曲线</span></div>
+    <button class="btn btn-primary ob-cta" id="obStart">开始训练</button>
+    <div class="ob-priv">视频与音频均在本地浏览器处理，绝不外传<br>内测 Demo · 演示数据均已显式标注</div>
+  </div>
+</div>
+
+<!-- ==================== 登录 / 注册页 ==================== -->
+<div class="authview" id="authView">
+  <div class="auth-in">
+    <div class="auth-card">
+      <h2 id="authTitle">登录 AI 智能镜</h2>
+      <div class="asub" id="authSub">本地保存训练记录，支持游客体验</div>
+      <div class="auth-tabs" id="authTabs">
+        <button data-mode="login" class="on">登录</button>
+        <button data-mode="register">注册档案</button>
+      </div>
+      <div class="field"><label>学号 / 手机号</label><input id="authAccount" type="text" placeholder="请输入学号或手机号"></div>
+      <div class="field" id="authRegFields" style="display:none">
+        <div class="field-row">
+          <div class="field"><label>姓名</label><input id="authName" type="text" placeholder="姓名"></div>
+          <div class="field"><label>年级</label><input id="authGrade" type="text" placeholder="如 大三"></div>
+        </div>
+        <div class="field"><label>学校</label><input id="authSchool" type="text" placeholder="所在院校"></div>
+        <div class="field"><label>专业</label><input id="authMajor" type="text" placeholder="如 小学教育"></div>
+        <div class="field"><label>训练目标</label>
+          <select id="authGoal"><option>日常试讲</option><option>教资面试</option><option>师范生技能大赛</option><option>求职面试</option></select>
+        </div>
+      </div>
+      <div class="field"><label id="authPwdLabel">密码</label><input id="authPwd" type="password" placeholder="请输入密码"></div>
+      <div class="auth-err" id="authErr"></div>
+      <button class="btn btn-primary auth-submit" id="authSubmit">登录</button>
+      <button class="btn btn-ghost auth-guest" id="authGuest">游客体验（仅本机保存）</button>
+      <div class="auth-note">账号与档案仅保存在本机浏览器，不上传服务器；<br>换设备或清除浏览器数据后需重新建立档案。</div>
+    </div>
+  </div>
+</div>
+
+<!-- ==================== 场次详情弹窗 ==================== -->
+<div class="detail-mask" id="detailMask">
+  <div class="detail-box">
+    <h3 id="detailTitle">训练场次详情</h3>
+    <div class="dsub" id="detailSub"></div>
+    <div class="detail-grid" id="detailGrid"></div>
+    <div class="dt-sec">本轮预警标签（对应指标编号）</div>
+    <div class="dt-tags" id="detailTags"></div>
+    <div style="margin-top:18px"><button class="btn btn-mist" id="detailClose" style="width:100%;justify-content:center">关闭</button></div>
+  </div>
+</div>
+
+</div><!-- /.app -->
+
 <script>
 /* ============================================================
    AI智能镜 · 师范生试讲教态测评教研平台
-   五维体系：亲和力 / 表现力 / 稳定性 / 课堂感 / 改进度
+   四大评分维度：面部神态行为 / 教学交互行为 / 肢体手势行为 / 躯体姿态稳定性 + 训练改进度
    ============================================================ */
 'use strict';
 
@@ -798,571 +1281,24 @@ function toast(msg) {
   toastTimer = setTimeout(() => el.classList.remove('show'), 2400);
 }
 
-/* ==================== 后台阈值配置 ==================== */
-const TH_DEFAULT = {
-  headDown1: 30, headDown2: 45, headDown3: 60,     // 低头占比% 三级区间
-  smileMin: 25,                                     // 微笑时长达标%
-  gazeMin: 50,                                      // 环视覆盖达标%
-  armCross1: 20, armCross2: 35,                     // 抱臂占比%
-  leanMin: 30,                                      // 前倾占比%
-  encourageMin: 3,                                  // 鼓励用语达标次数
-  toneMin: 60,                                      // 语调柔和度
-  pauseMin: 3,                                      // 提问后留白停顿(秒)
-  rateVarMin: 15,                                   // 语速波动阈值
-  interactMin: 2,                                   // 交互暗示达标次数
-  emotionMin: 60,                                   // 情绪匹配度
-  roleMin: 60,                                      // 角色代入度
-  improveStep: 10,                                  // 改善幅度阈值(%)
-  relapseMax: 2,                                    // 旧问题复发判定次数
-  scoreDrop: 5,                                     // 得分回落阈值(分)
-  /* —— 评分逻辑 & 校验规则优化 —— */
-  minDuration: 120,                                 // 最低有效试讲时长（秒），不足则拒绝出分
-  validTeachMin: 72,                                // 有效教学行为占比达标线(%)
-  coreWeight: 1.5,                                  // 核心硬性指标扣分权重倍数
-  bonusWeight: 1.0                                  // 加分项权重倍数
-};
-const TH_META = [
-  ['headDown1', '低头看稿占比 · 轻度提示', 10, 60, 5, '%'],
-  ['headDown2', '低头看稿占比 · 中度扣分', 20, 70, 5, '%'],
-  ['headDown3', '低头看稿占比 · 重度扣分', 30, 85, 5, '%'],
-  ['smileMin', '微笑时长达标线', 5, 60, 5, '%'],
-  ['gazeMin', '目光环视覆盖达标线', 20, 90, 5, '%'],
-  ['armCross1', '抱臂封闭体态 · 触发线', 5, 50, 5, '%'],
-  ['armCross2', '抱臂封闭体态 · 重度线', 10, 70, 5, '%'],
-  ['leanMin', '倾听前倾体态达标线', 10, 70, 5, '%'],
-  ['encourageMin', '鼓励性评价用语达标次数', 1, 10, 1, '次'],
-  ['toneMin', '语调柔和度达标线', 30, 90, 5, ''],
-  ['pauseMin', '提问后留白停顿达标', 1, 8, 1, '秒'],
-  ['rateVarMin', '语速波动阈值', 5, 40, 5, ''],
-  ['interactMin', '虚拟交互暗示达标次数', 1, 8, 1, '次'],
-  ['emotionMin', '教态与文本情绪匹配度', 30, 90, 5, ''],
-  ['roleMin', '教师角色代入度达标线', 30, 90, 5, ''],
-  ['improveStep', '改进度 · 改善幅度阈值', 3, 30, 1, '%'],
-  ['relapseMax', '改进度 · 旧问题复发判定', 1, 6, 1, '次'],
-  ['scoreDrop', '改进度 · 得分回落阈值', 2, 15, 1, '分'],
-  ['minDuration', '最低有效试讲时长门槛', 30, 300, 10, '秒'],
-  ['validTeachMin', '有效教学行为占比达标线', 40, 95, 5, '%'],
-  ['coreWeight', '核心硬性指标 · 扣分权重倍数', 0.5, 2.5, 0.1, '×'],
-  ['bonusWeight', '鼓励类加分项 · 权重倍数', 0.5, 1.8, 0.1, '×']
-];
+/* 顺序加载 config.js / scoring.js 后，从单一全局命名空间 window.AIM 解构绑定 */
+const CFG = window.AIM.CONFIG, SC = window.AIM.SCORING;
+const TH_DEFAULT = CFG.TH_DEFAULT, TH_META = CFG.TH_META;
+const DIMS = CFG.DIMS, LEVEL = CFG.LEVEL, MASTERS = CFG.MASTERS, MSTR = CFG.MSTR;
+const TABLES = CFG.TABLES, FIXES = CFG.FIXES, SEEK = CFG.SEEK, SPEECH = CFG.SPEECH;
+const bandOf = SC.bandOf, r1 = SC.r1, tierScore = SC.tierScore, scoreDim = SC.scoreDim;
+const scoreTotal = SC.scoreTotal, riskIndex = SC.riskIndex, scoreImprove = SC.scoreImprove;
+
 let TH = Object.assign({}, TH_DEFAULT);
 try {
-  const saved = JSON.parse(localStorage.getItem('ai_mirror_th') || 'null');
+  const saved = JSON.parse(localStorage.getItem('aimirror_th') || 'null');
   if (saved) TH = Object.assign(TH, saved);
 } catch (e) {}
 
-/* ==================== 五维定义 ==================== */
-const DIMS = [
-  {
-    key: 'qinhe', name: '亲和力', icon: '☺', color: '#7E9AAC', bg: '#EAF0F3',
-    basis: '教师资格考试 · 仪表仪态 / 言语表达',
-    mode: 'score',
-    intro: '聚焦面部神态、目光交流、倾听体态与评价用语，衡量教师与"学生"之间的心理距离。'
-  },
-  {
-    key: 'biaoxian', name: '表现力', icon: '✦', color: '#8FAAB8', bg: '#EDF2F5',
-    basis: '田家炳杯 · 教学素养 / 教态感染力',
-    mode: 'sub',
-    intro: '四个二级子维度各 25 分，行为锚定四级评定：优秀 21-25 / 良好 16-20 / 合格 11-15 / 待改进 0-10。'
-  },
-  {
-    key: 'wending', name: '稳定性', icon: '◈', color: '#7E9AAC', bg: '#EAF0F3',
-    basis: '骨架关键点 · 重心 / 头部 / 视线 / 抗干扰',
-    mode: 'sub',
-    intro: '区分"为教学主动做的手势与移步"和"无意识抖动、晃动、小动作"，后者才判定为不稳定。'
-  },
-  {
-    key: 'ketang', name: '课堂感', icon: '◉', color: '#8FAAB8', bg: '#EDF2F5',
-    basis: '教资面试 · 教学实施 / 情境创设',
-    mode: 'score',
-    intro: '识别教态层面呈现的课堂节奏、虚拟交互暗示、情绪适配与角色代入，不评判教案设计优劣。'
-  },
-  {
-    key: 'gaijin', name: '改进度', icon: '↗', color: '#D68F5D', bg: '#FBEDE3',
-    basis: '教资面试 · 教学反思 / 田家炳杯 · 发展潜力',
-    mode: 'progress',
-    intro: '不做单条视频独立打分，依赖历史多轮训练原始指标库做跨场次纵向对比分析。'
-  }
-];
-
-/* ==================== 名师示范课例库 ==================== */
-const MASTERS = {
-  qinhe: [
-    { who: '于永正《珍珠鸟》', tag: '神态亲和', seg: '全程神态 / 提问环节', key: '于永正 珍珠鸟 公开课',
-      desc: '于永正老师全程神态松弛温和，提问时面带浅笑，不刻意、不夸张，用平和的神态降低学生紧张感，是亲和力神态的经典范本。',
-      point: '对照自己试讲视频，观察是否存在全程面部紧绷、持续皱眉。' },
-    { who: '窦桂梅《秋天的怀念》', tag: '目光环视', seg: '课堂互动环节', key: '窦桂梅 秋天的怀念 公开课',
-      desc: '课堂互动时，窦桂梅老师会依次看向不同位置学生，目光停留、呼应发言者，不会盯着教案或者 PPT，形成对话感。',
-      point: '练习定点环视：在模拟学生区域预设 3-4 个视线落点，有序移动。' },
-    { who: '王崧舟《长相思》', tag: '倾听体态', seg: '学生发言环节', key: '王崧舟 长相思 公开课',
-      desc: '学生发言的时候，王崧舟老师会微微俯身、上身前倾，认真倾听，肢体姿态传递接纳感，而非站在高处单向讲授。',
-      point: '提问后身体微微前倾，避免抱臂、侧身回避等封闭体态。' },
-    { who: '于永正《珍珠鸟》· 评价语言', tag: '鼓励用语', seg: '学生作答反馈', key: '于永正 珍珠鸟 课堂实录',
-      desc: '遇到学生回答不完整，于永正常说："你能想到这一点，很了不起，谁愿意再补充？"，不用否定式评价。',
-      point: '把"不对、错了"替换为"先肯定思考价值，再引导修正"。' }
-  ],
-  biaoxian: [
-    { who: '于漪《海燕》', tag: '情绪精神', seg: '文学文本讲授片段', key: '于漪 海燕 课堂实录',
-      desc: '讲授文学文本，情绪随文本起伏；朗读段落手臂舒展，身体俯仰配合文字意境；提问时身体微微前倾，体态服务于文本情感渲染，表现力集中体现在情绪精神状态、肢体动态感染力。',
-      point: '对着镜子分段练习导入、提问、小结，避免全程"一张脸"。' },
-    { who: '王崧舟《圆明园的毁灭》', tag: '节奏张力', seg: '导入—叙述—提问', key: '王崧舟 圆明园的毁灭 公开课',
-      desc: '导入激昂、叙述沉痛、提问俯身倾听；不同教学段落，面部神态、身体姿态有明显区分；教学节奏张力、情境适配表现非常典型。',
-      point: '标记试讲脚本关键点（导入/提问/重难点/小结），为每点设计对应体态。' },
-    { who: '吴正宪 · 小学数学课堂', tag: '理科教态', seg: '知识点讲解与提问', key: '吴正宪 小学数学公开课',
-      desc: '讲解知识点手势辅助演示，提问身体微微向前，肢体动态不夸张但富有活力；情绪积极稳定，适合理科类试讲师范生学习，避免肢体过度表演化。',
-      point: '手势开合有度，避免抠手、抱臂、抖腿等冗余小动作。' }
-  ],
-  wending: [
-    { who: '王崧舟《长相思》', tag: '站姿重心', seg: '00:01–04:00 导入与朗读', key: '王崧舟 长相思 公开课',
-      desc: '站姿重心稳定，没有无意识晃身体；只有教学需要才移步；即便情绪浓烈，身体依旧稳，不会伴随多余抖动。对标子维度：站姿重心稳定性、头部与视线稳定性。',
-      point: '练习"丁字步 / 平行开立"标准试讲站姿，回看视频区分主动移步与无意识晃动。' },
-    { who: '窦桂梅《秋天的怀念》', tag: '杜绝小动作', seg: '04:30–08:00 师生问答互动', key: '窦桂梅 秋天的怀念 完整公开课',
-      desc: '虽然表现力很强，但没有多余小动作；手势全部服务教学，不会出现抠手、抖身体；提问、倾听时站姿保持平稳。对标子维度：肢体多余小动作、试讲过程抗干扰状态。',
-      point: '双手虚放于腹前或自然垂落，录制 10 分钟统计小动作次数并逐次减少。' },
-    { who: '于永正《珍珠鸟》', tag: '抗干扰', seg: '02:00–06:00 学生作答反馈', key: '于永正 珍珠鸟 公开课实录',
-      desc: '即使学生回答偏离预设，教师体态依旧从容稳定，没有慌乱体态；极少冗余肢体动作，重心始终平稳。对标子维度全部 4 项，尤其适合训练抗干扰状态。',
-      point: '刻意模拟忘词卡顿场景做脱敏练习；卡顿时先停顿思考，身体不要跟着退缩。' }
-  ],
-  ketang: [
-    { who: '王崧舟《长相思》', tag: '节奏留白', seg: '03:15–05:40', key: '王崧舟 长相思 公开课',
-      desc: '导入抒情放缓语速，提问后刻意留出 3-5 秒留白停顿，讲授高潮段落适度提升语速，不同教学段落节奏有明显区分，还原真实课堂的韵律节奏。',
-      point: '读完问题后短暂停顿 3-5 秒，再继续往下讲，还原真实课堂。' },
-    { who: '于永正《草》', tag: '虚拟交互', seg: '02:20–04:10', key: '于永正 草 课堂实录',
-      desc: '进行模拟学生角色扮演互动，提问时目光扫视全场，手势指向假想学生位置，停顿等待虚拟学生回答，把无生模拟上课演绎成真实课堂。',
-      point: '提问句出现时，目光扫向模拟学生区域并稍作停顿，给出作答信号。' },
-    { who: '窦桂梅《秋天的怀念》', tag: '情绪适配', seg: '04:00–06:30', key: '窦桂梅 秋天的怀念 公开课',
-      desc: '讲到亲情感伤段落，语调低沉柔和；引导学生感悟生命价值时，语气上扬、眼神饱含共情，教态情绪完全跟随课文情感流转。',
-      point: '抒情段落放缓语调、神态柔和；激趣段落语气上扬，做到内容、神态、语调统一。' },
-    { who: '吴正宪 · 小学数学公开课', tag: '环节过渡', seg: '05:10–07:20', key: '吴正宪 小学数学公开课',
-      desc: '每个活动切换时，会配合手势、简短过渡话语，实现活动之间柔和转接，课堂流程一气呵成。',
-      point: '在导入转新授、讲授转提问处增加简短过渡句，配合身体与手势轻微变化。' },
-    { who: '霍懋征 · 识字课《聪明》', tag: '角色代入', seg: '01:30–03:50', key: '霍懋征 聪明 识字课',
-      desc: '整体教态从容大方，作为课堂引导者，姿态平视学生，没有高高在上，也没有拘谨怯懦，完美呈现小学教师的课堂角色。',
-      point: '以平等引导者身份开展教学，既不像学生答辩汇报，也不做舞台式夸张表演。' }
-  ],
-  gaijin: [
-    { who: '于永正 · 《珍珠鸟》磨课录像', tag: '刻意修正', seg: '多版试讲对比', key: '于永正 珍珠鸟 磨课 多版对比',
-      desc: '同一篇课文多次试讲打磨，刻意修正自身低头看稿、语速过快的习惯；多次录课复盘，逐步减少负面行为占比，是师范生反复迭代训练的范本。',
-      point: '训练不是简单重复录视频，要针对反馈点刻意调整，否则不产生进步。' },
-    { who: '窦桂梅 · 《秋天的怀念》磨课记录', tag: '多维同步', seg: '多轮打磨记录', key: '窦桂梅 秋天的怀念 磨课',
-      desc: '反复打磨眼神环视、情绪语调、环节过渡，多轮试讲同步修正多项教态细节，而不是只修改单一问题片段，实现综合课堂表现提升。',
-      point: '每轮锁定 1-2 个基础问题重点攻克，不要泛泛录制。' },
-    { who: '王崧舟 · 《长相思》磨课素材', tag: '持续向好', seg: '多轮指标跟踪', key: '王崧舟 长相思 磨课',
-      desc: '多次试讲跟踪，目光交流、倾听体态、节奏留白等多项核心指标持续优化，并非偶然单次表现好，是长期打磨的结果。',
-      point: '优秀教态是稳定习惯，不是临场偶然发挥，避免一轮好一轮差的震荡。' },
-    { who: '吴正宪 · 小学数学磨课案例', tag: '成果固化', seg: '跨课题稳定性验证', key: '吴正宪 小学数学 磨课',
-      desc: '经过打磨修正的体态、手势习惯，在后续不同课题试讲中可以稳定保持，旧问题不会反复反弹，实现能力固化。',
-      point: '练习前快速回顾历史训练报告，给自己设置行为提醒，巩固已养成习惯。' },
-    { who: '霍懋征 · 多版课堂教学实录', tag: '进阶打磨', seg: '跨年代实录对比', key: '霍懋征 课堂教学实录',
-      desc: '随着教学熟练度提升，会不断挖掘更细节的教态、语言优化点；总体课堂质量持续提升，同时持续发现新的打磨方向。',
-      point: '先解决低头、抱臂等基础问题，再打磨情绪适配、节奏过渡等高阶细节。' }
-  ]
-};
-
-/* ==================== 亲和力 / 课堂感：正负向标签规则库 ==================== */
-/* v[0]=简洁版 v[1]=温和引导版(内测默认) v[2]=鼓励版；{T} 为时间戳占位 */
-const RULES = [
-  /* ---------- 亲和力 · 正向 ---------- */
-  { dim:'qinhe', code:'Q-01', type:'pos', title:'神态自然舒展 · 适度微笑',
-    sig:'人脸表情检测：微笑持续时长 / 皱眉累计时长',
-    hit:(m,t)=> m.smile >= t.smileMin,
-    v:['【{T}】神态柔和，微笑自然，有助于拉近与学生的距离，亲和力表现良好。',
-       '【{T}】你的面部状态松弛温和，自然的微笑能够缓解学生答题的紧张情绪，值得保持。',
-       '【{T}】柔和舒展的神态，更容易让学生愿意主动表达想法。'],
-    master:{ who:'于永正《珍珠鸟》', key:'于永正 珍珠鸟 公开课',
-      desc:'于永正老师全程神态松弛温和，提问时面带浅笑，不刻意、不夸张，用平和的神态降低学生紧张感，是亲和力神态的经典范本。' } },
-
-  { dim:'qinhe', code:'Q-02', type:'pos', title:'视线均匀覆盖 · 环视全场',
-    sig:'视线落点热力分析、眼球坐标分布、目光覆盖占比',
-    hit:(m,t)=> m.gazeSweep >= t.gazeMin,
-    v:['【{T}】目光环视范围均衡，兼顾全场学生，具备良好的课堂交流感。',
-       '【{T}】有序环视的目光，让每一位学生都有被关注的感受，很好。',
-       '【{T}】你有意识地移动视线和学生建立交流，体现面向全体学生的理念。'],
-    master:{ who:'窦桂梅《秋天的怀念》', key:'窦桂梅 秋天的怀念 公开课',
-      desc:'课堂互动时，窦桂梅老师会依次看向不同位置学生，目光停留、呼应发言者，不会盯着教案或者 PPT，形成对话感。' } },
-
-  { dim:'qinhe', code:'Q-03', type:'pos', title:'倾听体态开放 · 躯干前倾',
-    sig:'人体骨架姿态判定：躯干倾斜角度、手臂姿态',
-    hit:(m,t)=> m.leanForward >= t.leanMin && m.armCross < t.armCross1,
-    v:['【{T}】倾听姿态开放、身体微微前倾，传递对学生表达的尊重。',
-       '【{T}】上身微微前倾的肢体动作，传递出认真倾听、愿意接纳学生想法的态度。',
-       '【{T}】开放舒展的体态，搭建了平等的师生对话氛围。'],
-    master:{ who:'王崧舟《长相思》', key:'王崧舟 长相思 公开课',
-      desc:'学生发言的时候，王崧舟老师会微微俯身、上身前倾，认真倾听，肢体姿态传递接纳感，而非站在高处单向讲授。' } },
-
-  { dim:'qinhe', code:'Q-04', type:'pos', title:'鼓励性 / 接纳性评价用语',
-    sig:'语音转文字 + 关键词匹配：没关系、大胆试一试、你的想法很特别、敢于思考就很棒',
-    hit:(m,t)=> m.encourageWords >= t.encourageMin,
-    v:['【{T}】善用激励引导语言，保护学生表达意愿，契合平等对话的课堂要求。',
-       '【{T}】你能够先肯定学生思考，再进行引导，符合严慈相济的育人要求。',
-       '【{T}】这样的评价语言，能持续激发学生主动思考、大胆发言的信心。'],
-    master:{ who:'于永正《珍珠鸟》', key:'于永正 珍珠鸟 课堂实录',
-      desc:'遇到学生回答不完整，于永正常说："你能想到这一点，很了不起，谁愿意再补充？"，不用否定式评价。' } },
-
-  { dim:'qinhe', code:'Q-05', type:'pos', title:'语调平和舒缓 · 无命令口吻',
-    sig:'音频音调、语调起伏特征分析',
-    hit:(m,t)=> m.toneSoft >= t.toneMin,
-    v:['【{T}】沟通语气平等温和，符合师生对话的定位，没有压迫感。',
-       '【{T}】舒缓柔和的语调，适合引导学生慢慢感悟、细细体会文本。',
-       '【{T}】对话式的语气，避免单向说教，更容易走进学生。'],
-    master:{ who:'窦桂梅《秋天的怀念》', key:'窦桂梅 秋天的怀念 公开课',
-      desc:'引导感悟情感时，语速放缓、语调柔软，是对话式引导，不是下达指令式讲课。' } },
-
-  /* ---------- 亲和力 · 负向 ---------- */
-  { dim:'qinhe', code:'Q-F01', type:'neg', title:'低头注视稿件占比过高',
-    sig:'头部俯仰角度检测、低头时长占本段比例',
-    hit:(m,t)=> m.headDown >= t.headDown1,
-    v:['长时间低头看稿，缺少眼神互动，建议增加环视动作。',
-       '【{T}】本段低头看稿时间偏长，目光较少投向学生区域，可以熟悉内容，适当抬眼环视。',
-       '【{T}】尽量熟悉试讲内容，减少紧盯文稿，用目光和"学生"建立连接。'],
-    master:{ who:'对照窦桂梅课堂', key:'窦桂梅 秋天的怀念 公开课',
-      desc:'优秀教师不会持续低头看稿，依靠记忆、目光和学生建立连接。' } },
-
-  { dim:'qinhe', code:'Q-F02', type:'neg', title:'表情固化 · 缺少积极面部表达',
-    sig:'人脸表情识别，面部表情变化频次',
-    hit:(m,t)=> m.smile < t.smileMin * 0.6,
-    v:['本段神态偏严肃刻板，可适当增加自然的面部表达，弱化距离感。',
-       '【{T}】面部表情比较单一，可以试着放松面部，配合教学内容加入自然微笑。',
-       '亲和不是刻意大笑，保持松弛自然的神态，能拉近和学生的距离。'],
-    master:{ who:'对照于永正课例', key:'于永正 珍珠鸟 公开课',
-      desc:'亲和不是刻意大笑，而是松弛、有温度的面部状态，全程紧绷会拉开师生距离。' } },
-
-  { dim:'qinhe', code:'Q-F03', type:'neg', title:'双臂交叉抱胸等封闭体态',
-    sig:'人体骨架关键点识别、手臂姿态判定',
-    hit:(m,t)=> m.armCross >= t.armCross1,
-    v:['抱臂属于封闭体态，建议调整为开放姿态，传递接纳感。',
-       '【{T}】双臂交叉的姿态容易给人距离感，可以双手自然垂放、轻搭在讲台。',
-       '倾听学生发言时，打开肢体，舒展肩膀，传递愿意接纳想法的信号。'],
-    master:{ who:'对照王崧舟倾听姿态', key:'王崧舟 长相思 公开课',
-      desc:'开放舒展的肢体，才利于营造接纳的课堂氛围；抱臂在特级公开课中极少出现。' } },
-
-  { dim:'qinhe', code:'Q-F04', type:'neg', title:'高频直接否定 / 呵斥式表述',
-    sig:'负面关键词匹配：不对、错了、安静、不要这样想',
-    hit:(m,t)=> m.negWords >= 1,
-    v:['尽量减少直接否定，优先采用引导式评价语言，保护学生学习积极性。',
-       '【{T}】可以先肯定学生思考的价值，再慢慢引导完善答案，避免直接否定。',
-       '参考特级教师的评价思路：先鼓励，再补充，保护学生的思考热情。'],
-    master:{ who:'对照于永正评价语言', key:'于永正 珍珠鸟 课堂实录',
-      desc:'优秀教师优先肯定思考价值，再引导修正，不直接否定学生。' } },
-
-  /* ---------- 课堂感 · 正向 ---------- */
-  { dim:'ketang', code:'K-01', type:'pos', title:'教学节奏张弛有度 · 提问留白',
-    sig:'音频语速波动检测、停顿留白时长统计、教学环节时序切分',
-    hit:(m,t)=> m.rateVar >= t.rateVarMin && m.pauseRatio >= 40,
-    v:['【{T}】教学节奏把控得当，提问环节设置合理留白，具备真实课堂的时间韵律感，课堂感表现良好。',
-       '【{T}】你能够根据教学环节调整语速节奏，提问之后留出假想学生思考的停顿，有助于构建真实课堂氛围，值得保持。',
-       '【{T}】快慢相宜的授课节奏，让 10 分钟试讲摆脱单纯背诵，营造出沉浸式的课堂体验。'],
-    master:{ who:'王崧舟《长相思》', key:'王崧舟 长相思 公开课',
-      desc:'导入抒情放缓语速，提问后刻意留出 3-5 秒留白停顿，讲授高潮段落适度提升语速，不同教学段落节奏有明显区分，还原真实课堂的韵律节奏（参考课例 03:15-05:40 片段）。' } },
-
-  { dim:'ketang', code:'K-02', type:'pos', title:'虚拟课堂交互暗示',
-    sig:'骨架手势识别、目光扫视行为检测、提问语句与肢体动作时序匹配',
-    hit:(m,t)=> m.interactCues >= t.interactMin,
-    v:['【{T}】能够配合教学内容做出模拟课堂交互的肢体、神态暗示，具备很强的无生模拟授课意识。',
-       '【{T}】在提问环节配合环视手势，给虚拟学生预留思考、作答的动作信号，让试讲不再是单向背诵。',
-       '【{T}】即使没有真实学生在场，你的动作神态也构建起师生对话的课堂场域。'],
-    master:{ who:'于永正《草》', key:'于永正 草 课堂实录',
-      desc:'进行模拟学生角色扮演互动，提问时目光扫视全场，手势指向假想学生位置，停顿等待虚拟学生回答，把无生模拟上课演绎成真实课堂（参考课例 02:20-04:10 片段）。' } },
-
-  { dim:'ketang', code:'K-03', type:'pos', title:'教态情绪与文本基调适配',
-    sig:'人脸情绪识别、音频语调起伏、教学文本情绪标签做时序对齐比对',
-    hit:(m,t)=> m.emotionMatch >= t.emotionMin,
-    v:['【{T}】神态、语调贴合文本情感基调，教态表现和教学内容高度统一，课堂感染力较强。',
-       '【{T}】讲授抒情段落时放缓语调、神态柔和；激趣段落语气上扬，用外在表现烘托课堂教学氛围。',
-       '【{T}】跟随教学内容同步变化的神态语调，能够把文本情感传递给台下"虚拟学生"。'],
-    master:{ who:'窦桂梅《秋天的怀念》', key:'窦桂梅 秋天的怀念 公开课',
-      desc:'讲到亲情感伤段落，语调低沉柔和；引导学生感悟生命价值时，语气上扬、眼神饱含共情，教态情绪完全跟随课文情感流转（参考课例 04:00-06:30 片段）。' } },
-
-  { dim:'ketang', code:'K-04', type:'pos', title:'教学环节过渡自然',
-    sig:'环节切换时间切片、过渡语句关键词识别、切换瞬间姿态手势变化检测',
-    hit:(m,t)=> m.transition >= 55,
-    v:['【{T}】各教学环节过渡衔接流畅自然，课堂流程完整连贯，体现良好课堂组织意识。',
-       '【{T}】从导入转到新授时，配合适度手势与过渡话语，让课堂流转顺滑，避免环节之间生硬跳跃。',
-       '【{T}】流畅的课堂过渡，帮助构建完整的课堂叙事，让试讲更接近真实上课状态。'],
-    master:{ who:'吴正宪 · 小学数学公开课', key:'吴正宪 小学数学公开课',
-      desc:'每个活动切换时，会配合手势、简短过渡话语，实现活动之间柔和转接，课堂流程一气呵成（参考课例 05:10-07:20 片段）。' } },
-
-  { dim:'ketang', code:'K-05', type:'pos', title:'教师角色代入到位',
-    sig:'综合姿态、面部神态、音频综合打分，区分学生式拘谨 / 过度表演两种极端状态',
-    hit:(m,t)=> m.roleFit >= t.roleMin,
-    v:['【{T}】教师角色代入充分，既具备课堂主导感，又保持平等对话姿态，符合小学教师职业形象。',
-       '【{T}】摆脱普通汇报发言的状态，进入小学课堂教师角色，把握好庄重与亲和之间的平衡。',
-       '【{T}】你已经很好完成从"师范生"到"上课教师"的角色转换，课堂气场自然得体。'],
-    master:{ who:'霍懋征 · 识字课《聪明》', key:'霍懋征 聪明 识字课',
-      desc:'整体教态从容大方，作为课堂引导者，姿态平视学生，没有高高在上，也没有拘谨怯懦，完美呈现小学教师的课堂角色（参考课例 01:30-03:50 片段）。' } },
-
-  /* ---------- 课堂感 · 负向 ---------- */
-  { dim:'ketang', code:'K-F01', type:'neg', title:'节奏平铺直叙 · 缺少留白',
-    sig:'音频语速方差过小、提问语句之后无停顿、全片段语速高度一致',
-    hit:(m,t)=> m.rateVar < t.rateVarMin,
-    v:['本段整体节奏平铺直叙，提问缺少思考留白，更偏向背诵稿件，建议区分不同教学环节的语速快慢。',
-       '【{T}】整段试讲语速变化很小，提问之后可以留出几秒假想学生思考的停顿，模拟真实课堂节奏。',
-       '【{T}】导入、提问、小结可以刻意调整语速；读完问题，短暂停顿，再继续往下讲，还原真实课堂。'],
-    master:{ who:'对照王崧舟《长相思》课例', key:'王崧舟 长相思 公开课',
-      desc:'优秀课堂会有快慢、停顿变化；全程匀速背诵会消解课堂氛围感，是无生试讲大忌。' } },
-
-  { dim:'ketang', code:'K-F02', type:'neg', title:'缺少虚拟课堂交互暗示',
-    sig:'出现提问 / 小组活动关键词，但无匹配的环视、手势、停顿动作',
-    hit:(m,t)=> m.interactCues < t.interactMin,
-    v:['缺少模拟课堂交互的肢体神态信号，单向输出感较强，建议增加面向虚拟学生的互动暗示。',
-       '【{T}】虽然设计了提问环节，但缺少对应的眼神环视、手势示意，没有体现和虚拟学生对话。',
-       '【{T}】读到提问句时，目光扫向模拟学生区域，稍作停顿，模拟等待学生作答的状态。'],
-    master:{ who:'对照于永正《草》课例', key:'于永正 草 课堂实录',
-      desc:'无生试讲不等于独自念课文，需要用眼神手势完成虚拟交互；只念文本会丢失课堂感。' } },
-
-  { dim:'ketang', code:'K-F03', type:'neg', title:'神态语调与内容情绪割裂',
-    sig:'教学片段文本情绪标签，和人脸情绪、音频语调起伏不匹配',
-    hit:(m,t)=> m.emotionMatch < t.emotionMin,
-    v:['神态语调与教学文本情绪匹配度不足，可以跟随教学内容调整表情、语气，烘托课堂氛围。',
-       '【{T}】本片段课文带有抒情 / 激趣色彩，但你的神态语调没有同步变化，容易造成课堂感染力不足。',
-       '【{T}】讲授抒情段落，适当放缓语气，面部神态柔和；激趣段落语气可以适度上扬，做到内容、神态、语调统一。'],
-    master:{ who:'对照窦桂梅《秋天的怀念》课例', key:'窦桂梅 秋天的怀念 公开课',
-      desc:'教态情绪跟随教学内容同步变化；神态语调一成不变会削弱课堂代入感。' } },
-
-  { dim:'ketang', code:'K-F04', type:'neg', title:'教学环节生硬跳转',
-    sig:'环节切换点无过渡语句、切换瞬间姿态无过渡，直接跳转下一模块',
-    hit:(m,t)=> m.transition < 45,
-    v:['教学环节之间跳转较为生硬，建议补充简短过渡话语或者手势，让课堂流转更加连贯。',
-       '【{T}】从导入转到新授直接跳转，缺少过渡衔接，课堂整体流畅度受到影响。',
-       '【{T}】在环节切换处，增加简短过渡句，配合身体、手势轻微变化，让课堂过渡更加顺滑。'],
-    master:{ who:'对照吴正宪公开课课例', key:'吴正宪 小学数学公开课',
-      desc:'优秀课例环节流转自然；模块之间直接硬切，会破坏完整课堂氛围感。' } },
-
-  { dim:'ketang', code:'K-F05', type:'neg', title:'角色定位失衡（拘谨 / 过度表演）',
-    sig:'骨架姿态蜷缩检测、表情幅度异常检测，区分拘谨、过度表演两类状态',
-    hit:(m,t)=> m.roleFit < t.roleMin,
-    v:['教师角色代入有所欠缺，需要调整状态，把握好课堂庄重与亲和之间的平衡点。',
-       '【{T}】当前状态偏向拘谨（或过度表演），距离真实小学课堂教师角色有差距。',
-       '【{T}】调整身体姿态，做到大方舒展，以平等引导者身份开展教学，避免怯场或者刻意表演。'],
-    master:{ who:'对照霍懋征识字课《聪明》课例', key:'霍懋征 聪明 识字课',
-      desc:'教师是平等引导者；既不能像学生答辩汇报，也不能舞台式夸张表演。' } }
-];
-
-/* ==================== 表现力 / 稳定性：4 子维度 × 25 分 · 行为锚定四级 ==================== */
-const SUB_DIMS = {
-  biaoxian: [
-    { nm:'情绪精神状态', sig:'面部情绪强度、眉头状态、头部姿态、低头频次',
-      keys:['emotionIntensity','frown','headDown'],
-      calc:(m)=> clamp(92 - m.frown * 0.8 - m.headDown * 0.6 + (m.emotionIntensity - 50) * 0.32, 0, 100),
-      lv:{
-        ex:{ d:'全程精神饱满，情绪积极昂扬；面部有丰富适度的情绪起伏，讲授、提问、总结环节情绪区分明显，自信舒展，无萎靡、胆怯神态。',
-             g:'可以把这种饱满状态固定下来，成为你稳定的课堂底色', p:'这份自信舒展的精神面貌，正是小学课堂最需要的感染力' },
-        good:{ d:'整体精神状态较好，大部分环节情绪积极；少数时刻神态平淡，整体自信，偶有短暂拘谨。',
-             g:'在环节切换处刻意多做一点情绪区分，课堂层次会更分明', p:'你已经有很好的状态基础，再放松一点点会更出彩' },
-        pass:{ d:'精神尚可，情绪起伏很少，大部分时间面部平淡；存在轻微紧张拘谨，但不打断试讲。',
-             g:'试试在导入和提问处刻意调动面部情绪，让表情跟着内容走', p:'紧张是正常的，多练几次你会越来越舒展' },
-        weak:{ d:'精神萎靡、神情黯淡；频繁低头躲闪，明显紧张怯懦，全程情绪没有变化。',
-             g:'先对着镜子分段练习导入、提问、小结片段，从"抬眼、放松眉头"开始', p:'每位老师都是从紧张走过来的，先给自己一个小目标：抬头看向前方' } },
-      tip:'1. 对着镜子分段练习导入、提问、小结片段；2. 刻意调动面部情绪，避免全程"一张脸"。' },
-
-    { nm:'肢体动态感染力', sig:'手势幅度、手势频率、身体转动角度、身体位移频次、冗余小动作检出',
-      keys:['gestureFreq','motionAmp','fidgetCount'],
-      calc:(m)=> clamp(m.gestureFreq / 11.5 * 40 + m.motionAmp / 95 * 45 + 14 - m.fidgetCount * 2.2, 0, 100),
-      lv:{
-        ex:{ d:'肢体动作随教学内容自然变化；手势开合有度，身体有适度的转动、移步；朗诵、提问、讲解重点时有对应体态配合，没有僵硬固定姿势。',
-             g:'保持这份自然，注意手势始终服务于内容即可', p:'你的肢体表达很有课堂张力，学生很容易被吸引' },
-        good:{ d:'有配套教学的肢体动作，手势较为自然；身体有少量动态变化，个别环节动作偏少。',
-             g:'为重难点讲解再设计 1-2 个标志性手势，强化重点提示', p:'已经有不错的肢体意识，再放开一点会更好' },
-        pass:{ d:'仅有少量手势辅助，身体基本静止不动；手势比较呆板，动作变化少。',
-             g:'区分导入、提问、重难点讲解，各设计一个配套手势', p:'从"双手自然打开"这一个动作开始练习，变化会慢慢多起来' },
-        weak:{ d:'几乎无辅助教学的肢体动作；频繁出现抠手、抱臂、抖腿等多余小动作；身体僵住一动不动。',
-             g:'先把双手虚放于腹前，去掉冗余小动作，再逐步加入教学手势', p:'先给自己一个小目标：这节课减少一半的小动作，你做得到' } },
-      tip:'1. 区分导入、提问、重难点讲解设计配套手势；2. 减少抱臂、双手紧攥等防御姿态。' },
-
-    { nm:'教学节奏张力', sig:'身体姿态随时间变化曲线，环节切换时姿态改变程度',
-      keys:['postureVariety','rateVar'],
-      calc:(m)=> clamp(m.postureVariety / 88 * 55 + m.rateVar / 30 * 42, 0, 100),
-      lv:{
-        ex:{ d:'体态节奏匹配教学流程：导入舒展有张力；提问时身体微微前倾；讲重难点姿态加重；小结沉稳收束；快慢变化和教学环节高度匹配。',
-             g:'这套节奏设计很成熟，可以迁移到不同课题的试讲中', p:'你的体态节奏已经在为教学服务了，非常有课堂感' },
-        good:{ d:'大体能跟随教学环节改变体态节奏；部分环节体态节奏和内容脱节。',
-             g:'标记脚本上的导入 / 提问 / 重难点 / 小结四个点，逐点设计体态', p:'大框架已经对了，补齐几个关键点的体态就更完整' },
-        pass:{ d:'体态节奏几乎无变化，从头到尾姿态模式单一，环节切换看不出体态区分。',
-             g:'先做最基础的：提问时前倾一点，小结时站稳收住', p:'每节课只练一个节奏点，几轮下来你会看到明显变化' },
-        weak:{ d:'体态节奏混乱；频繁晃动，或者全程纹丝不动，和教学情境完全脱节。',
-             g:'先在讲稿上标出环节切换点，为每个切换点配一个固定动作', p:'从"环节切换时换一次站姿"开始，进步会很快出现' } },
-      tip:'1. 标记试讲脚本关键点：导入 / 提问 / 重难点 / 小结；2. 每个关键点设计对应的身体姿态。' },
-
-    { nm:'情境适配表现', sig:'不同教学片段（导入、提问、朗读、总结）下表情、姿态差异度',
-      keys:['emotionMatch','postureVariety'],
-      calc:(m)=> clamp(m.emotionMatch / 92 * 60 + m.postureVariety / 88 * 36, 0, 100),
-      lv:{
-        ex:{ d:'不同教学情境体态区分清晰：创设情境时姿态舒展；启发提问身体前倾；鼓励性讲述神态开放；完全贴合课堂模拟场景，有代入感。',
-             g:'这种情境适配能力可以迁移到任何课文，继续打磨细节', p:'你的课堂代入感很强，听的人会被带进情境里' },
-        good:{ d:'多数情境体态适配，少数情境体态没有变化，代入感尚可。',
-             g:'找出还没变化的那个情境，单独练 3 遍', p:'大部分情境已经很到位了，补齐剩下的一两个就好' },
-        pass:{ d:'部分情境体态错位，例如讲故事仍然身体僵硬，整体代入感偏弱。',
-             g:'分段录制视频，对比不同情境之间的姿态差别', p:'先挑一个你最喜欢的段落做到位，再逐步扩展到其他段落' },
-        weak:{ d:'所有教学情境体态完全一致；没有课堂代入感，像生硬背诵稿子。',
-             g:'先观看优秀课例模仿不同情境体态，再分段录制对比', p:'从"讲故事时放松肩膀"这样的小改变开始，代入感会慢慢建立' } },
-      tip:'1. 观看优秀课例模仿不同情境体态；2. 分段录制视频，对比情境之间姿态差别。' }
-  ],
-
-  wending: [
-    { nm:'站姿重心稳定性', sig:'双脚坐标、躯干倾斜角度、重心上下 / 左右波动幅度',
-      keys:['centerSway'],
-      calc:(m)=> clamp(98 - m.centerSway * 1.35, 0, 100),
-      lv:{
-        ex:{ d:'双脚站位合理，重心稳定落在两脚之间；无频繁挪脚、身体前后左右摇晃；移步是教学需要的主动移动，不是无意识晃动。',
-             g:'保持这份稳定，注意移步仍然服务于教学需要', p:'你的站姿已经很有教师范儿，给人沉稳可信的感觉' },
-        good:{ d:'整体站姿稳定，极少无意识晃动；偶有小幅重心偏移，很快可以回正，不影响课堂观感。',
-             g:'回看视频，区分"主动移步"和"无意识晃身体"', p:'已经很稳了，把偶尔的偏移也收住就更完美' },
-        pass:{ d:'存在小幅身体摇晃、轻微挪脚；重心偶尔偏移，能够勉强维持站姿。',
-             g:'练习"丁字步 / 平行开立"标准试讲站姿，每次练 10 分钟', p:'站姿是最容易改善的一项，坚持一周就能看到变化' },
-        weak:{ d:'身体持续摇晃、频繁来回挪脚、重心不断摇摆；身体歪斜，站立难以稳住。',
-             g:'先做 10 分钟靠墙站，建立身体中轴感，再练丁字步站姿', p:'站姿改善见效最快，先从双脚站稳这一个小目标开始' } },
-      tip:'1. 练习"丁字步 / 平行开立"标准试讲站姿；2. 录制视频回看，区分主动移步和无意识晃身体。' },
-
-    { nm:'肢体多余小动作', sig:'手部异常动作检出、腿部抖动识别、衣物拉扯动作识别、攥拳频次',
-      keys:['fidgetCount'],
-      calc:(m)=> clamp(96 - m.fidgetCount * 4.2 - m.armCross * 0.35, 0, 100),
-      lv:{
-        ex:{ d:'全程几乎无多余小动作；无抖手、攥拳、抠手指、扯衣角、抖腿、转笔等；双手自然摆放，手势全部服务教学内容。',
-             g:'保持双手自然垂放或虚放腹前的习惯', p:'干净利落的肢体，让学生的注意力完全集中在内容上' },
-        good:{ d:'偶然出现一两次微小多余小动作，出现后可以自主控制停止，不频繁反复。',
-             g:'录制 10 分钟试讲，统计小动作出现的时刻，逐个消灭', p:'只是偶尔一两次，稍加留意就能完全去掉' },
-        pass:{ d:'会反复出现抠手、攥衣角等小动作；动作频次中等，对试讲有轻微干扰。',
-             g:'双手虚放于腹前或自然垂落，给手一个"安放位置"', p:'给自己设定每节课减少 3 次小动作的目标，循序渐进' },
-        weak:{ d:'高频出现抖腿、抠手、攥衣服、身体扭动等冗余动作，严重分散听课注意力。',
-             g:'先固定双手位置（虚放腹前），再逐步减少腿部与躯干动作', p:'这是最容易量化改善的一项，先从手的安放开始练' } },
-      tip:'1. 双手虚放于腹前或自然垂落；2. 录制 10 分钟试讲，统计小动作出现次数，刻意减少。' },
-
-    { nm:'头部与视线稳定性', sig:'头部偏转 / 晃动幅度、低头时长占比、眼球视线落点波动',
-      keys:['headSway','gazeWander','headDown'],
-      calc:(m)=> clamp(96 - m.headSway * 0.9 - m.gazeWander * 0.55, 0, 100),
-      lv:{
-        ex:{ d:'头部平稳，无无意识频繁点头、摇头；视线环视模拟学生区域，不会无规律乱瞟；低头看稿是短时查阅，不是长时间埋着头。',
-             g:'保持定点环视的习惯，视线落点可以更均匀', p:'你的目光很稳，学生会感到被持续关注' },
-        good:{ d:'头部偶有无意识小幅晃动；视线大体面向模拟学生，偶尔无目的瞟向别处，很快拉回。',
-             g:'训练定点环视：在模拟学生区域固定 3-4 个视线落点', p:'整体朝向是对的，把偶尔飘走的视线拉回来就好' },
-        pass:{ d:'头部晃动频次偏高；视线飘忽不定，经常游离；看稿件时间偏长。',
-             g:'在试讲稿上标记关键点，尽量脱稿；刻意练习定点环视', p:'先做到"讲完一句看一眼学生"，慢慢就能脱稿' },
-        weak:{ d:'头部不停晃动；视线到处乱飘，频繁躲闪；大部分时间低头盯住稿子。',
-             g:'先把内容记熟，再练抬头环视；可以按段落逐步脱稿', p:'脱稿是最难也最值得练的一步，先拿下导入一分钟' } },
-      tip:'1. 标记试讲稿关键点，尽量脱稿；2. 训练定点环视，固定几个模拟学生的看向位置。' },
-
-    { nm:'试讲过程抗干扰状态', sig:'卡顿时刻骨架姿态变化、肩膀收缩幅度、躯干后倾偏移量',
-      keys:['calmOnPause','centerSway'],
-      calc:(m)=> clamp(20 + m.calmOnPause * 0.82 - m.fidgetCount * 0.9, 0, 100),
-      lv:{
-        ex:{ d:'遇到卡顿、忘词时，身体姿态依旧平稳，不会出现身体蜷缩、缩脖子、身体后缩等慌乱体态；情绪与体态不会因为卡壳出现明显崩坏。',
-             g:'可以把"卡顿时先停顿、身体不动"的方法分享给同学', p:'你的从容感很珍贵，这正是课堂驾驭力的体现' },
-        good:{ d:'出现忘词卡顿，体态有短暂紧张变化，但可以快速调整恢复稳定状态。',
-             g:'刻意模拟忘词场景做脱敏练习，缩短调整时间', p:'你已经能很快调整回来了，再多练几次会更从容' },
-        pass:{ d:'遇到卡顿忘词，身体出现明显紧张姿态（缩肩、身体后躲），需要较长时间平复。',
-             g:'卡顿时刻告诉自己：先停 2 秒，肩膀放松，再继续', p:'卡顿人人都会有，关键是身体的反应可以练稳' },
-        weak:{ d:'一旦忘词卡顿，身体明显慌乱退缩，肩膀蜷缩、身体躲闪，严重中断试讲状态。',
-             g:'做脱敏练习：故意在练习中制造卡顿，保持站姿不变、先停顿思考', p:'把"卡顿时站稳"练成条件反射，课堂状态就不会断' } },
-      tip:'1. 刻意模拟忘词卡顿场景做脱敏练习；2. 卡顿时刻保持站姿不变，先停顿思考，不要身体跟着退缩。' }
-  ]
-};
-
-function levelOf(v) {
-  if (v >= 21) return 'ex';
-  if (v >= 16) return 'good';
-  if (v >= 11) return 'pass';
-  return 'weak';
-}
-const LEVEL_CN = { ex:'优秀', good:'良好', pass:'合格', weak:'待改进' };
-const LEVEL_CLS = { ex:'lv-ex', good:'lv-gd', pass:'lv-ps', weak:'lv-wk' };
-
-/* ==================== 改进度：跨场次纵向对比标签 ==================== */
-const IMPROVE_RULES = [
-  { code:'M-01', type:'pos', title:'同类教态问题占比显著下降',
-    sig:'多场次历史原始指标比对：低头占比、抱臂时长、皱眉时长、语速异常片段占比等不良行为占比下降幅度统计',
-    when:(c,t)=> c.dropRate >= t.improveStep,
-    v:['【{T}】【对比本轮 - 上一轮训练】同类教态问题占比显著下降，能够吸收之前反馈建议，改进度表现良好。',
-       '【{T}】【对比本轮 - 上一轮训练】可以看到你针对上一轮指出的问题做出调整，问题发生占比明显降低，坚持练习会持续进步。',
-       '【{T}】【对比本轮 - 上一轮训练】进步非常直观！你落实了上一轮的改进建议，教态短板得到明显修复。'],
-    master:{ who:'于永正 · 《珍珠鸟》磨课课例', key:'于永正 珍珠鸟 磨课 多版对比',
-      desc:'同一篇课文多次试讲打磨，刻意修正自身低头看稿、语速过快的习惯；多次录课复盘，逐步减少负面行为占比，是师范生反复迭代训练的范本。' } },
-
-  { code:'M-02', type:'pos', title:'历史改进建议多项被落实',
-    sig:'历史报告问题清单标签匹配，统计已落实建议数量、落实率',
-    when:(c,t)=> c.fixRate >= 50,
-    v:['【{T}】【历史建议落实统计】本轮落实多条历史改进建议，表情、姿态、课堂交互多项行为同步优化，成长效果突出。',
-       '【{T}】【历史建议落实统计】你能够对照历史训练报告多条提示调整自己，不止修改一处问题，多维度同步提升，值得继续保持。',
-       '【{T}】【历史建议落实统计】把过去训练的建议真正转化为课堂行为，你的自主复盘训练取得实实在在的成效。'],
-    master:{ who:'窦桂梅 · 《秋天的怀念》多轮磨课记录', key:'窦桂梅 秋天的怀念 磨课',
-      desc:'反复打磨眼神环视、情绪语调、环节过渡，多轮试讲同步修正多项教态细节，而不是只修改单一问题片段，实现综合课堂表现提升。' } },
-
-  { code:'M-03', type:'pos', title:'核心指标连续向好',
-    sig:'连续多轮指标时序曲线分析，计算核心指标变化趋势斜率，识别持续向好走向',
-    when:(c,t)=> c.trendUp === true,
-    v:['【{T}】【多轮趋势分析】微笑、目光环视等核心教态指标连续向好，呈现稳定提升趋势，训练效果持续积累。',
-       '【{T}】【多轮趋势分析】可以看到经过多次练习，你的核心教态能力稳步向上，稳定的训练习惯会持续放大你的优势。',
-       '【{T}】【多轮趋势分析】坚持训练带来了稳定成长，核心教态指标持续进步，你的训练已经形成正向积累效应。'],
-    master:{ who:'王崧舟 · 《长相思》磨课素材', key:'王崧舟 长相思 磨课',
-      desc:'多次试讲跟踪，目光交流、倾听体态、节奏留白等多项核心指标持续优化，并非偶然单次表现好，是长期打磨的结果。' } },
-
-  { code:'M-04', type:'pos', title:'旧问题复发率低 · 成果巩固',
-    sig:'历史已修复问题标签库，检测旧问题复现频次，统计新增问题数量',
-    when:(c,t)=> c.relapse <= t.relapseMax && c.newIssue <= 2,
-    v:['【{T}】【旧问题复发检测】已经整改完成的教态问题复发率低，同时新增问题较少，可以很好巩固已取得的训练成果。',
-       '【{T}】【旧问题复发检测】之前改掉的低头、抱臂等行为很少再次出现，练习时做到了巩固成果，继续聚焦剩余短板即可。',
-       '【{T}】【旧问题复发检测】很棒，你守住了之前练习的成果，不再重复出现老毛病，只需要攻克剩余小问题。'],
-    master:{ who:'吴正宪 · 小学数学磨课案例', key:'吴正宪 小学数学 磨课',
-      desc:'经过打磨修正的体态、手势习惯，在后续不同课题试讲中可以稳定保持，旧问题不会反复反弹，实现能力固化。' } },
-
-  { code:'M-05', type:'pos', title:'整体向上 · 进入精细化打磨阶段',
-    sig:'本轮综合得分对比历史得分；区分：旧问题修复、本轮新增待优化问题集合',
-    when:(c,t)=> c.scoreDelta > 0 && c.newIssue > 0,
-    v:['【{T}】【综合得分 & 新短板识别】本轮综合得分高于历史版本，虽然暴露出少量新的细节短板，但是整体能力向上，属于正常成长现象。',
-       '【{T}】【综合得分 & 新短板识别】随着你的教态水平提升，会看到更多精细化的小问题，这代表训练进入更深层次打磨阶段。',
-       '【{T}】【综合得分 & 新短板识别】整体分数持续走高，发现新细节问题恰恰说明你的训练已经进入精雕细琢的进阶阶段。'],
-    master:{ who:'霍懋征 · 多版课堂教学实录对比', key:'霍懋征 课堂教学实录',
-      desc:'随着教学熟练度提升，会不断挖掘更细节的教态、语言优化点；总体课堂质量持续提升，同时持续发现新的打磨方向。' } },
-
-  { code:'M-F01', type:'neg', title:'历史重点问题未见改善',
-    sig:'历史重点问题标签匹配，不良行为持续占比变化幅度接近 0，无改善迹象',
-    when:(c,t)=> c.dropRate < 3 && c.fixRate < 30,
-    v:['历史反馈的重点教态问题本轮未见明显改善，建议对照历史报告针对性刻意练习。',
-       '【{T}】【对比本轮 - 上一轮训练】上一轮指出的问题，本轮发生占比变化不大，需要在练习时刻意注意该行为。',
-       '【{T}】【对比本轮 - 上一轮训练】练习时，专门针对该问题设置自我提醒，录制完回看视频，观察该行为是否减少。'],
-    master:{ who:'对照于永正磨课案例', key:'于永正 珍珠鸟 磨课 多版对比',
-      desc:'训练不是简单重复录视频，需要针对反馈点刻意调整；单纯重复录制，不针对短板改变，训练不会产生进步。' } },
-
-  { code:'M-F02', type:'neg', title:'已修复旧问题复发',
-    sig:'已修复问题标签库，检测多项旧问题高频复现，综合指标相比上一轮明显回落',
-    when:(c,t)=> c.relapse > t.relapseMax,
-    v:['多项已经改善的旧教态问题再次高频出现，训练成果出现回落，需要巩固之前已经养成的良好教态习惯。',
-       '【{T}】【旧问题复发检测】本轮低头看稿 / 抱臂等之前改善的行为又多次出现，说明习惯还没有完全固化，还需要强化刻意训练。',
-       '【{T}】【旧问题复发检测】练习前快速回顾历史训练报告，给自己设置行为提醒，录制时时刻觉察体态神态，巩固已习得的良好习惯。'],
-    master:{ who:'对照窦桂梅磨课记录', key:'窦桂梅 秋天的怀念 磨课',
-      desc:'教态习惯需要反复固化，若练习不刻意觉察，旧习惯容易反弹；需要多次强化练习才能稳定。' } },
-
-  { code:'M-F03', type:'neg', title:'核心指标震荡起伏',
-    sig:'连续多轮核心指标曲线剧烈震荡，无稳定上升斜率，表现波动幅度大',
-    when:(c,t)=> c.fluctuate === true,
-    v:['核心教态指标波动较大，表现受临场状态影响明显，尚未形成稳定固化的教态行为习惯。',
-       '【{T}】【多轮趋势分析】你的表现起伏比较明显，有时候表现很好，有时候问题又较多，说明良好教态还没有内化为稳定习惯。',
-       '【{T}】【多轮趋势分析】不要只靠临场发挥；每一次练习都刻意落实规范，把好的神态体态练成本能，减少状态波动。'],
-    master:{ who:'对照王崧舟课例参考', key:'王崧舟 长相思 磨课',
-      desc:'优秀教师的教态是稳定习惯，不是临场偶然发挥；反复震荡代表尚未完成行为内化。' } },
-
-  { code:'M-F04', type:'neg', title:'同等条件下整体表现回落',
-    sig:'同等难度条件下，本轮综合得分显著低于上一轮训练得分',
-    when:(c,t)=> c.scoreDelta <= -t.scoreDrop,
-    v:['在试讲条件相近情况下，本轮综合表现较上一轮有所下滑，建议复盘对比两轮视频，寻找表现回落的原因。',
-       '【{T}】【得分纵向对比】同等条件下，本轮整体表现不及上一轮，可以打开历史视频，逐段对比找差距。',
-       '【{T}】【得分纵向对比】可以回看两份视频，重点对比亲和力、课堂感、姿态的片段，定位发生退化的具体行为。'],
-    master:{ who:'对照吴正宪磨课案例', key:'吴正宪 小学数学 磨课',
-      desc:'同等课题条件下出现分数回落，代表部分教态习惯发生退化，需要复盘对比视频定位具体行为。' } },
-
-  { code:'M-F05', type:'neg', title:'长期停留在基础问题循环',
-    sig:'多轮历史问题标签统计，问题集合始终停留在低头、抱臂等基础问题',
-    when:(c,t)=> c.basicLoop === true,
-    v:['多轮训练仍然反复出现基础教态问题，未能进入细节精细化打磨阶段，需要聚焦基础问题集中突破。',
-       '【{T}】【训练进阶检测】多轮练习依旧反复遇到基础体态神态问题，还没有进入高阶细节打磨，优先攻克基础短板。',
-       '【{T}】【训练进阶检测】每一轮练习锁定 1-2 个基础问题作为攻克重点，练习时刻意约束，逐个解决，不要泛泛录制视频。'],
-    master:{ who:'对照霍懋征教学成长案例', key:'霍懋征 课堂教学实录',
-      desc:'师范生成长路径为先解决低头、抱臂等基础问题，之后才打磨情绪适配、节奏过渡等高阶细节；长期困在基础问题，说明缺少靶向刻意练习。' } }
-];
-
-/* ==================== 教态信号采集引擎 ==================== */
-/* 说明：Demo 采用确定性伪随机信号发生器模拟多路 AI 识别通道输出
-   （人脸表情 / 骨架关键点 / 视线落点 / 音频语调 / 时序环节切分）。
-   若浏览器端 face-api 实时识别已就绪，真实表情与头部姿态信号会参与修正。 */
+/* ==================== 新体系信号采集引擎（4 表实测值） ====================
+   Demo 用确定性伪随机发生器模拟多路 AI 通道输出：人脸表情 / 头部姿态 /
+   骨架关键点 / 视线分区 / 时序环节切分。浏览器端 face-api 就绪时，真实
+   表情与低头信号会参与修正。所有信号均为演示数据，报告显式标注。 */
 function mulberry32(a) {
   return function () {
     a |= 0; a = a + 0x6D2B79F5 | 0;
@@ -1372,32 +1308,23 @@ function mulberry32(a) {
   };
 }
 
-/* 指标取值区间：[最低水平值, 最高水平值]
-   —— 由样本整体水平系数 lvl(0~1) 线性插值，保证不同试讲样本之间有真实区分度 */
+/* 各指标取值区间 [低水平, 高水平]，由样本整体水平系数 lvl(0~1) 线性插值 */
 const RANGE = {
-  /* 鼓励类加分信号（越高越好） */
-  smile: [10, 52], gazeSweep: [30, 82], leanForward: [12, 55],
-  encourageWords: [0.5, 8], toneSoft: [45, 85],
-  pauseRatio: [15, 60], rateVar: [4, 26], interactCues: [0, 6],
-  emotionMatch: [30, 85], transition: [20, 80], roleFit: [35, 88],
-  motionAmp: [25, 85], gestureFreq: [1, 10], postureVariety: [20, 80],
-  calmOnPause: [40, 90], emotionIntensity: [30, 85],
-  teachRatio: [50, 92],
-  /* 不良行为信号（越低越好） */
-  headDown: [55, 8], frown: [45, 5], armCross: [40, 4], negWords: [5, 0],
-  fidgetCount: [8, 1], centerSway: [40, 8], headSway: [38, 8],
-  gazeWander: [45, 10], idleRatio: [30, 6], noiseRatio: [26, 5]
+  smile: [10, 72], faceCam: [35, 96], gazeFreq: [0.5, 8.2], turnCount: [0, 4.2],
+  leanAsk: [10, 86], gestureFreq: [0.3, 4.2], leanListen: [8, 66], teachRatio: [50, 94],
+  headDown: [62, 6], tense: [68, 8], badPosture: [56, 3], jitter: [54, 3],
+  swayCm: [19, 1.8], headJitter: [2.9, 0.3], bodySway: [56, 3], footOffset: [33, 3],
+  stepCount: [8.5, 0.6], idleRatio: [32, 5], noiseRatio: [24, 4]
 };
 const SPREAD = {
-  smile: 8, gazeSweep: 9, headDown: 9, frown: 7, armCross: 7, leanForward: 8,
-  encourageWords: 1.2, negWords: 0.8, toneSoft: 6, rateVar: 3.4, pauseRatio: 7,
-  interactCues: 0.9, emotionMatch: 7, transition: 8, roleFit: 7,
-  motionAmp: 8, gestureFreq: 1.4, postureVariety: 8, fidgetCount: 1.2,
-  centerSway: 6, headSway: 6, gazeWander: 6, calmOnPause: 7, emotionIntensity: 7,
-  teachRatio: 5, idleRatio: 5, noiseRatio: 4
+  smile: 9, faceCam: 8, gazeFreq: 1.1, turnCount: 0.7, leanAsk: 10,
+  gestureFreq: 0.6, leanListen: 9, teachRatio: 5,
+  headDown: 10, tense: 10, badPosture: 9, jitter: 9,
+  swayCm: 3.2, headJitter: 0.45, bodySway: 9, footOffset: 5, stepCount: 1.3,
+  idleRatio: 5, noiseRatio: 3.5
 };
+const INT_KEYS = ['gazeDirs', 'turnFull'];
 
-/* 样本整体水平系数：由视频特征哈希决定，稳定复现（同一视频每次测评结果一致） */
 function levelOfSample(seed) {
   const r = mulberry32(seed ^ 0x9e3779b9)();
   return clamp(0.30 + r * 0.72, 0.30, 1);
@@ -1417,37 +1344,38 @@ function collectSignals(duration, seed) {
     const seg = { t0: i * segLen, t1: (i + 1) * segLen };
     keys.forEach((k) => {
       const rg = RANGE[k];
-      // 基准值随样本整体水平线性插值
       const baseV = rg[0] + (rg[1] - rg[0]) * lvl;
       drift[k] = drift[k] * 0.62 + (rnd() * 2 - 1) * 0.5;
       let v = baseV + drift[k] * SPREAD[k] + (rnd() * 2 - 1) * SPREAD[k] * 0.42;
-      // 教学环节规律：开头导入略紧张，中段渐入佳境，结尾小结略收
       const p = i / Math.max(1, n - 1);
-      if (k === 'headDown') v += (1 - p) * 6;
-      if (k === 'smile') v += Math.sin(p * Math.PI) * 8;
-      if (k === 'fidgetCount') v += (1 - p) * 1.4;
-      if (k === 'centerSway') v += (1 - p) * 4;
-      if (k === 'emotionIntensity') v += Math.sin(p * Math.PI) * 7;
-      seg[k] = k.indexOf('Words') > 0 || k === 'interactCues' || k === 'fidgetCount'
-        ? Math.max(0, Math.round(v)) : clamp(v, 0, 100);
+      /* 教学环节规律：开头略紧张，中段渐入佳境 */
+      if (k === 'headDown' || k === 'tense') v += (1 - p) * 6;
+      if (k === 'smile' || k === 'gestureFreq') v += Math.sin(p * Math.PI) * 8;
+      if (k === 'swayCm' || k === 'bodySway') v += (1 - p) * 2.5;
+      seg[k] = clamp(v, 0, 100);
     });
+    /* 分档派生量 */
+    seg.gazeDirs = clamp(Math.round(seg.gazeFreq * 0.45 + lvl * 1.2), 1, 3);
+    seg.turnFull = seg.turnCount >= 1 && (lvl > 0.52 || rnd() > 0.35);
+    seg.gestureAmp = lvl > 0.52 ? '适中' : (rnd() > 0.5 ? '偏小' : '偏大');
     segs.push(seg);
   }
 
-  // 全局指标（段加权平均）
   const g = {};
-  keys.forEach((k) => {
-    g[k] = segs.reduce((s, x) => s + x[k], 0) / n;
-  });
+  keys.forEach((k) => { g[k] = segs.reduce((s, x) => s + x[k], 0) / n; });
+  g.gazeDirs = clamp(Math.round(g.gazeFreq * 0.45 + lvl * 1.2), 1, 3);
+  g.turnFull = g.turnCount >= 1 && (lvl > 0.52);
+  g.gestureAmp = lvl > 0.52 ? '适中' : (g.gestureFreq < 2 ? '偏小' : '偏大');
+  /* 保留旧字段名以兼容实时数据面板与有效行为过滤 */
   g.teachRatio = clamp(g.teachRatio, 0, 100);
   g.idleRatio = clamp(g.idleRatio, 0, 100);
 
-  // 真实识别信号修正（若摄像头 + 模型可用）
+  /* 真实识别信号修正（摄像头 + face-api 可用时） */
   if (STATE.liveRatio && STATE.liveRatio.samples > 0) {
     const L = STATE.liveRatio;
     g.smile = clamp(g.smile * 0.55 + L.smile * 0.45, 0, 100);
     g.headDown = clamp(g.headDown * 0.55 + L.headDown * 0.45, 0, 100);
-    g.frown = clamp(g.frown * 0.6 + L.frown * 0.4, 0, 100);
+    g.tense = clamp(g.tense * 0.6 + L.frown * 0.4, 0, 100);
     STATE.usedLive = true;
   }
   keys.forEach((k) => { g[k] = Math.round(g[k] * 10) / 10; });
@@ -1456,6 +1384,7 @@ function collectSignals(duration, seed) {
 
 /* 定位某指标最典型的连续片段（用于绑定评语时间戳） */
 function seekSeg(segs, key, mode) {
+  if (typeof segs[0][key] !== 'number') return { start: Math.round(segs[0].t0), end: Math.round(segs[Math.min(2, segs.length - 1)].t1) };
   let bi = 0;
   for (let i = 1; i < segs.length; i++) {
     const a = segs[i][key], b = segs[bi][key];
@@ -1464,220 +1393,17 @@ function seekSeg(segs, key, mode) {
   const s = Math.max(0, bi - 1), e = Math.min(segs.length - 1, bi + 1);
   return { start: Math.round(segs[s].t0), end: Math.round(segs[e].t1) };
 }
-const SEEK = {
-  'Q-01': ['smile', 'max'], 'Q-02': ['gazeSweep', 'max'], 'Q-03': ['leanForward', 'max'],
-  'Q-04': ['encourageWords', 'max'], 'Q-05': ['toneSoft', 'max'],
-  'Q-F01': ['headDown', 'max'], 'Q-F02': ['smile', 'min'], 'Q-F03': ['armCross', 'max'],
-  'Q-F04': ['negWords', 'max'],
-  'K-01': ['rateVar', 'max'], 'K-02': ['interactCues', 'max'], 'K-03': ['emotionMatch', 'max'],
-  'K-04': ['transition', 'max'], 'K-05': ['roleFit', 'max'],
-  'K-F01': ['rateVar', 'min'], 'K-F02': ['interactCues', 'min'], 'K-F03': ['emotionMatch', 'min'],
-  'K-F04': ['transition', 'min'], 'K-F05': ['roleFit', 'min']
-};
-
-/* ============================================================
-   0 分起评 · 权重化指标引擎
-   规则：
-   1) 总分从 0 开始，所有得分由「达标行为的持续占比 × 频次」阶梯累加得到
-   2) 核心硬性不良指标（长时间低头 / 封闭体态 / 否定式语言）高权重、按区间梯度大额扣分
-   3) 鼓励类加分项按持续占比阶梯加分：一闪而过只加少量，全程稳定做到才能接近满分
-   4) 有效教学行为过滤：无效动作 / 沉默 / 杂音不计分，并压制整体得分上限
-   ============================================================ */
-
-/* 阶梯加分：v 为实测持续占比/频次，target 为"拿满该项分值"的达标线 */
-function tierAdd(v, max, target, exp) {
-  return max * Math.pow(clamp(v / target, 0, 1), exp);
-}
-/* 区间梯度扣分：tiers 按严重程度降序 [[阈值, 扣分], ...] */
-function tierSub(bv, tiers) {
-  for (let i = 0; i < tiers.length; i++) { if (bv >= tiers[i][0]) return tiers[i][1]; }
-  return 0;
-}
-const r1 = (v) => Math.round(v * 10) / 10;
-
-/* —— 亲和力：加分项（满分合计 100 分）—— */
-const QH_ADD = [
-  { nm: '自然微笑（持续占比）', k: 'smile', max: 26, target: 60, exp: 0.75, unit: '%' },
-  { nm: '环视全场（目光覆盖）', k: 'gazeSweep', max: 24, target: 90, exp: 0.75, unit: '%' },
-  { nm: '鼓励性评价用语', k: 'encourageWords', max: 20, target: 9.5, exp: 0.75, unit: '次' },
-  { nm: '语调柔和亲切', k: 'toneSoft', max: 16, target: 92, exp: 0.75, unit: '' },
-  { nm: '前倾倾听体态', k: 'leanForward', max: 14, target: 64, exp: 0.75, unit: '%' }
-];
-/* —— 亲和力：扣分项（核心硬性指标 core:true 走高权重）—— */
-const QH_SUB = [
-  { nm: '长时间低头看稿', k: 'headDown', core: true, unit: '%', step: '%',
-    tiers: [[62, 10], [50, 6], [38, 3], [25, 1]] },
-  { nm: '持续封闭体态（抱臂 / 防御姿态）', k: 'armCross', core: true, unit: '%', step: '%',
-    tiers: [[45, 8], [34, 5], [22, 2], [12, 0.6]] },
-  { nm: '否定式 / 呵斥式语言', k: 'negWords', core: true, unit: '次', step: '次',
-    tiers: [[6, 9], [4, 5.5], [2, 2.5]] },
-  { nm: '皱眉等消极表情', k: 'frown', unit: '%', step: '%',
-    tiers: [[50, 4], [38, 2.2], [26, 0.8]] }
-];
-
-/* —— 课堂感：加分项（满分合计 100 分）—— */
-const KT_ADD = [
-  { nm: '虚拟课堂交互暗示', k: 'interactCues', max: 22, target: 7, exp: 0.75, unit: '次' },
-  { nm: '提问后留白停顿', k: 'pauseRatio', max: 20, target: 68, exp: 0.75, unit: '%' },
-  { nm: '教态情绪与文本匹配', k: 'emotionMatch', max: 20, target: 92, exp: 0.75, unit: '' },
-  { nm: '语速节奏变化', k: 'rateVar', max: 20, target: 30, exp: 0.8, unit: '' },
-  { nm: '环节过渡衔接', k: 'transition', max: 18, target: 88, exp: 0.75, unit: '' }
-];
-/* —— 课堂感：扣分项（bad 为严重程度换算，值越大越严重）—— */
-const KT_SUB = [
-  { nm: '缺少虚拟交互暗示', bad: (m) => Math.max(0, 3.5 - m.interactCues), unit: '次',
-    tiers: [[2.8, 5], [1.8, 3], [0.8, 1.2]] },
-  { nm: '语速平铺、缺少快慢层次', bad: (m) => Math.max(0, 18 - m.rateVar), unit: '',
-    tiers: [[12, 4], [7, 2], [3, 0.8]] },
-  { nm: '教态情绪与文本基调割裂', bad: (m) => Math.max(0, 62 - m.emotionMatch), unit: '',
-    tiers: [[28, 4], [16, 2.2], [7, 0.8]] },
-  { nm: '环节切换生硬、无过渡信号', bad: (m) => Math.max(0, 55 - m.transition), unit: '',
-    tiers: [[30, 3.5], [18, 1.8], [8, 0.6]] },
-  { nm: '视线游离、飘忽不定', bad: (m) => Math.max(0, m.gazeWander - 30), unit: '%',
-    tiers: [[18, 2.5], [10, 1.2], [4, 0.4]] },
-  { nm: '无效动作 / 沉默空白占比偏高', k: 'idleRatio', unit: '%', step: '%',
-    tiers: [[55, 10], [42, 5], [30, 2]] }
-];
-
-/* 有效教学行为系数：无效动作 / 杂音占比越高，整体得分上限被压得越低 */
-function validFactor(g) {
-  const t = TH;
-  return 0.85 + 0.15 * clamp(g.teachRatio / (t.validTeachMin || 72), 0, 1);
-}
-
-/* 通用维度计分 */
-function scoreByItems(g, addCfg, subCfg) {
-  const t = TH;
-  const vfac = validFactor(g);
-  const bw = t.bonusWeight || 1;
-  const cw = (t.coreWeight || 1.5) / 1.5;   // 1.5 倍为默认基准权重
-  const items = [];
-  let addSum = 0, subSum = 0;
-
-  addCfg.forEach((it) => {
-    const v = tierAdd(g[it.k], it.max, it.target, it.exp) * bw * vfac;
-    addSum += v;
-    const real = r1(g[it.k]);
-    items.push({
-      nm: it.nm, type: 'add', val: r1(v), max: it.max, core: false,
-      note: '实测 ' + real + it.unit + ' · 满分线 ' + it.target + it.unit +
-            ' · 达成 ' + Math.round(clamp(g[it.k] / it.target, 0, 1) * 100) + '%'
-    });
-  });
-
-  subCfg.forEach((it) => {
-    const bv = it.bad ? it.bad(g) : g[it.k];
-    const raw = tierSub(bv, it.tiers);
-    const v = raw * (it.core ? cw : 1);
-    subSum += v;
-    items.push({
-      nm: it.nm, type: 'sub', val: r1(v), max: null, core: !!it.core,
-      hit: raw > 0,
-      note: raw > 0
-        ? '实测 ' + r1(bv) + (it.unit || '') + ' · 命中梯度区间，扣 ' + r1(v) + ' 分' +
-          (it.core ? '（核心硬性指标 ×' + r1(cw) + ' 权重）' : '')
-        : '实测 ' + r1(bv) + (it.unit || '') + ' · 未达扣分梯度'
-    });
-  });
-
-  const score = Math.round(clamp(addSum - subSum, 0, 100));
-  const deductions = items.filter((x) => x.type === 'sub' && x.hit)
-    .map((x) => [x.nm + '（' + x.note.split(' · ')[0].replace('实测 ', '') + '）', r1(x.val)]);
-  return { score: score, items: items, addSum: r1(addSum), subSum: r1(subSum),
-           vfac: Math.round(vfac * 100) / 100, deductions: deductions };
-}
-
-function scoreQinhe(g) { return scoreByItems(g, QH_ADD, QH_SUB); }
-function scoreKetang(g) { return scoreByItems(g, KT_ADD, KT_SUB); }
-
-/* ==================== 行为锚定四级：表现力 / 稳定性（0 分起评） ==================== */
-function scoreSub(dimKey, g) {
-  const list = SUB_DIMS[dimKey];
-  const vfac = validFactor(g);   // 无效动作 / 杂音同样压制表现力与稳定性得分
-  const subs = list.map((sd) => {
-    const q = clamp(sd.calc(g) * vfac, 0, 100);      // 0 分起评：复合达标度 0-100
-    const v = Math.round(q / 4 * 10) / 10;           // 折算为该子维度 25 分制得分
-    return { nm: sd.nm, val: v, q: Math.round(q), lv: levelOf(v), sd: sd };
-  });
-  const total = Math.round(subs.reduce((a, b) => a + b.val, 0));
-  return { score: clamp(total, 0, 100), subs: subs };
-}
-
-/* ==================== 行为风险综合值（改进度对比基线） ==================== */
-function riskIndex(g) {
-  return Math.round(
-    g.headDown * 0.30 + g.armCross * 0.24 + g.frown * 0.18 +
-    g.gazeWander * 0.12 + g.fidgetCount * 1.6 + Math.max(0, 18 - g.rateVar) * 0.9
-  );
-}
-
-/* ==================== 改进度：跨场次纵向对比 ==================== */
-function scoreImprove(hist, cur) {
-  if (!hist || hist.length < 1) {
-    return { available: false, reason: '需要至少 2 次训练记录，才可生成改进度分析，请继续录制训练视频。' };
-  }
-  const prev = hist[hist.length - 1];
-  const curRisk = riskIndex(cur.raw);
-  const dropRate = Math.round((prev.risk - curRisk) * 10) / 10;   // 风险值下降幅度
-  const scoreDelta = Math.round((cur.total - prev.total) * 10) / 10;
-
-  // 建议落实率：上一轮问题标签本轮未再出现的比例
-  const prevIssues = prev.issues || [];
-  const stillOpen = prevIssues.filter((c) => (cur.issues || []).indexOf(c) >= 0);
-  const fixRate = prevIssues.length ? Math.round((1 - stillOpen.length / prevIssues.length) * 100) : 100;
-  const relapse = stillOpen.length;
-  const newIssue = (cur.issues || []).filter((c) => prevIssues.indexOf(c) < 0).length;
-
-  // 趋势：近 3 次综合得分
-  const series = hist.map((h) => h.total).concat([cur.total]);
-  const tail = series.slice(-3);
-  let trendUp = false, fluctuate = false;
-  if (tail.length >= 3) {
-    trendUp = tail[0] < tail[1] && tail[1] < tail[2];
-    const avg = tail.reduce((a, b) => a + b, 0) / tail.length;
-    const sd = Math.sqrt(tail.reduce((a, b) => a + Math.pow(b - avg, 2), 0) / tail.length);
-    fluctuate = sd > 6 && !trendUp;
-  } else if (tail.length === 2) {
-    trendUp = scoreDelta > 0;
-  }
-  // 基础问题循环：多轮都命中低头/抱臂类基础问题
-  const BASIC = ['Q-F01', 'Q-F03', 'Q-F02', 'K-F01', 'K-F02'];
-  const basicLoop = hist.length >= 2 &&
-    hist.slice(-2).every((h) => (h.issues || []).some((c) => BASIC.indexOf(c) >= 0)) &&
-    (cur.issues || []).some((c) => BASIC.indexOf(c) >= 0);
-
-  const cmp = { dropRate, scoreDelta, fixRate, relapse, newIssue, trendUp, fluctuate, basicLoop,
-                prevId: prev.id, prevName: prev.name, prevTotal: prev.total, curRisk, prevRisk: prev.risk };
-
-  // 区间计分：显著进步 / 小幅进步 / 基本无变化 / 小幅倒退 / 明显倒退
-  let s = 60;
-  if (dropRate >= TH.improveStep * 2) s += 22;
-  else if (dropRate >= TH.improveStep) s += 14;
-  else if (dropRate >= 3) s += 7;
-  else if (dropRate <= -TH.improveStep) s -= 16;
-  s += clamp(scoreDelta * 1.1, -14, 16);
-  if (fixRate >= 70) s += 10; else if (fixRate >= 40) s += 5; else if (fixRate < 25) s -= 8;
-  if (relapse > TH.relapseMax) s -= Math.min(14, (relapse - TH.relapseMax) * 4);
-  if (newIssue >= 4) s -= 5;
-  if (trendUp) s += 6;
-  if (fluctuate) s -= 8;
-  if (basicLoop) s -= 6;
-  s = clamp(s, 20, 98);
-
-  let band = '基本无变化', cls = 'lv-ps';
-  if (s >= 85) { band = '显著进步'; cls = 'lv-ex'; }
-  else if (s >= 70) { band = '小幅进步'; cls = 'lv-gd'; }
-  else if (s >= 55) { band = '基本无变化'; cls = 'lv-ps'; }
-  else if (s >= 40) { band = '小幅倒退'; cls = 'lv-ps'; }
-  else { band = '明显倒退'; cls = 'lv-wk'; }
-
-  return { available: true, score: Math.round(s), band, cls, cmp };
-}
 
 /* ==================== 训练档案存储 ==================== */
-const LS_KEY = 'ai_mirror_sessions';
+const LS_KEY = 'aimirror_sessions';
 function loadHist() {
-  try { return JSON.parse(localStorage.getItem(LS_KEY) || '[]'); } catch (e) { return []; }
+  try {
+    const raw = localStorage.getItem(LS_KEY);
+    if (raw != null) return JSON.parse(raw || '[]');
+    const old = localStorage.getItem('ai_mirror_sessions');
+    if (old != null) { const arr = JSON.parse(old || '[]'); localStorage.setItem(LS_KEY, old); localStorage.removeItem('ai_mirror_sessions'); return arr; }
+    return [];
+  } catch (e) { return []; }
 }
 function saveHist(arr) {
   try { localStorage.setItem(LS_KEY, JSON.stringify(arr)); } catch (e) { toast('本地存储写入失败'); }
@@ -1701,6 +1427,7 @@ const STATE = {
   aiReady: false,
   detectTimer: null
 };
+window.STATE = STATE;
 
 function hashStr(s) {
   let h = 2166136261;
@@ -1714,6 +1441,7 @@ $('verOpts').addEventListener('click', (e) => {
   if (!b) return;
   STATE.ver = parseInt(b.dataset.v, 10);
   Array.from($('verOpts').children).forEach((x) => x.classList.toggle('on', x === b));
+  if (window.AIM && window.AIM.SHELL) window.AIM.SHELL.syncVer(STATE.ver);
   renderAll();
   toast(['已切换：简洁版话术', '已切换：温和引导版话术（内测默认）', '已切换：鼓励版话术'][STATE.ver]);
 });
@@ -1950,53 +1678,10 @@ function startDetect() {
   }, 700);
 }
 
-/* ==================== 评语构建 ==================== */
-function buildComments(sig, sc, cmp) {
-  const out = [];
-  const g = sig.g;
-  // 亲和力 / 课堂感标签
-  RULES.forEach((r) => {
-    if (!r.hit(g, TH)) return;
-    const sk = SEEK[r.code] || [Object.keys(RANGE)[0], 'max'];
-    const seg = seekSeg(sig.segs, sk[0], sk[1]);
-    out.push({ dim: r.dim, code: r.code, type: r.type, title: r.title, sig: r.sig,
-      v: r.v, master: r.master, start: seg.start, end: seg.end });
-  });
-  // 表现力 / 稳定性子维度
-  [['biaoxian', sc.bx, 'B'], ['wending', sc.wd, 'W']].forEach((pair) => {
-    const dimKey = pair[0], obj = pair[1], pfx = pair[2];
-    obj.subs.forEach((sub, i) => {
-      const L = sub.sd.lv[sub.lv];
-      const mainKey = sub.sd.keys[0];
-      const seg = seekSeg(sig.segs, mainKey, sub.lv === 'ex' || sub.lv === 'good' ? 'max' : 'min');
-      const d = L.d;
-      out.push({
-        dim: dimKey, code: pfx + '-0' + (i + 1), type: (sub.lv === 'ex' || sub.lv === 'good') ? 'pos' : 'neg',
-        title: sub.nm + ' · ' + LEVEL_CN[sub.lv] + '（' + sub.val + '/25）',
-        sig: 'AI 可识别观测行为：' + sub.sd.sig,
-        v: ['【{T}】' + d, '【{T}】' + d + L.g + '。', '【{T}】' + d + L.p + '。'],
-        master: (MASTERS[dimKey] && MASTERS[dimKey][i]) || null,
-        start: seg.start, end: seg.end,
-        tip: sub.sd.tip
-      });
-    });
-  });
-  // 改进度
-  if (cmp && cmp.available) {
-    const worst = seekSeg(sig.segs, 'headDown', 'max');
-    IMPROVE_RULES.forEach((r) => {
-      if (!r.when(cmp.cmp, TH)) return;
-      out.push({ dim: 'gaijin', code: r.code, type: r.type, title: r.title, sig: r.sig,
-        v: r.v, master: r.master, start: worst.start, end: worst.end });
-    });
-  }
-  return out;
-}
-
+/* ==================== 评语构建（时间戳 + 3 套话术 + 正负不并存） ==================== */
 function fillVer(tpl, start, end) {
-  return tpl.replace(/\{T\}/g, fmtT(start) + '-' + fmtT(end));
+  return tpl.replace(/\{T\}/g, fmtT(start) + '-' + fmtT(end)).replace(/XX:XX-XX:XX/g, fmtT(start) + '-' + fmtT(end));
 }
-
 /* 名师课例统一缓存（评语可跨维度绑定文档内课例） */
 const MASTER_CACHE = [];
 function midOf(m) {
@@ -2004,6 +1689,67 @@ function midOf(m) {
   let i = MASTER_CACHE.indexOf(m);
   if (i < 0) { MASTER_CACHE.push(m); i = MASTER_CACHE.length - 1; }
   return i;
+}
+
+function buildComments(sig, sc, cmp) {
+  const out = [];
+  const g = sig.g;
+  ['S', 'I', 'L', 'T'].forEach((dimKey) => {
+    const obj = sc[dimKey];
+    const candidates = [];
+    obj.rows.forEach((row) => {
+      const it = row.it;
+      const v = row.real;
+      const sk = SEEK[it.code] || [it.key, 'max'];
+      const seg = seekSeg(sig.segs, sk[0], sk[1]);
+      let hit = null, type = null;
+      if (it.pos && it.pos.when(v, TH)) { hit = it.pos; type = 'pos'; }
+      else if (it.neg && it.neg.when(v, TH)) { hit = it.neg; type = 'neg'; }
+      if (!hit) return;
+      candidates.push({
+        dim: dimKey, code: it.code, type: type,
+        title: it.nm + ' · ' + (type === 'pos' ? '达标亮点' : '待改进'),
+        sig: it.sig, v: hit.v, master: hit.master, trigger: hit.trigger,
+        tip: type === 'neg' ? hit.tip : '',
+        start: seg.start, end: seg.end, real: v, unit: it.unit
+      });
+    });
+    /* 同片段最多输出 2 条改进建议；正向与预警话术不得出现在同一时段 */
+    const usedSlots = [];
+    let negCount = 0;
+    const overlap = (a, b) => !(a.end <= b.start || b.end <= a.start);
+    /* 优先保留待改进项（有可执行动作），再补正向亮点 */
+    candidates.sort((a, b) => (a.type === 'neg' ? 0 : 1) - (b.type === 'neg' ? 0 : 1));
+    candidates.forEach((c) => {
+      if (c.type === 'neg' && negCount >= 2) return;
+      if (usedSlots.some((u) => overlap(u, c))) return;
+      usedSlots.push(c);
+      if (c.type === 'neg') negCount++;
+      out.push(c);
+    });
+  });
+  /* 改进度评语（跨场次，不计入总分、不绑定单视频片段） */
+  if (cmp && cmp.available) {
+    const c = cmp.cmp;
+    const worst = seekSeg(sig.segs, 'headDown', 'max');
+    const lines = [];
+    if (c.fixed.length) lines.push('已改善：' + c.fixed.join('、'));
+    if (c.stillOpen.length) lines.push('仍待改：' + c.stillOpen.join('、'));
+    if (c.newList.length) lines.push('新出现：' + c.newList.join('、'));
+    if (!lines.length) lines.push('各维度表现稳定，建议保持当前训练节奏，继续打磨细节');
+    const body = lines.join('；');
+    out.push({
+      dim: 'M', code: 'M-01', type: 'pos', title: '本周 vs 上周改进对比 · ' + cmp.band,
+      sig: '跨场次原始指标纵向对比（改善幅度阈值 ' + TH.improveStep + '% / 复发判定 ' + TH.relapseMax + ' 次 / 回落阈值 ' + TH.scoreDrop + ' 分）',
+      trigger: cmp.band + '（' + cmp.score + ' 分，对比 ' + c.prevName + '）',
+      v: ['【{T}】' + body + '。',
+          '【{T}】和上一轮相比，' + body + '，继续保持记录、一次改进一个动作就好。',
+          '【{T}】' + body + '，每一点进步都值得被看见，继续加油。'],
+      master: MASTERS.M[0], tip: '',
+      start: worst.start, end: worst.end
+    });
+  }
+  return out;
 }
 
 /* ==================== 执行测评 ==================== */
@@ -2018,23 +1764,17 @@ async function runAnalysis() {
   const dur = STATE.duration;
   const need = TH.minDuration || 120;
 
-  /* —— 前置校验 ①：总时长门槛 —— */
-  if (dur < need) {
-    openGate('short', dur, null, 0);
-    return;
-  }
-  /* —— 前置校验 ②：有效试讲时长（剔除无效动作 / 沉默 / 杂音）—— */
+  /* 前置校验 ①：总时长门槛 */
+  if (dur < need) { openGate('short', dur, null, 0); return; }
+  /* 前置校验 ②：有效试讲时长（剔除无效动作 / 沉默 / 杂音） */
   const sig = collectSignals(dur, hashStr(STATE.videoName + '|' + Math.round(dur)));
   const effDur = dur * (sig.g.teachRatio / 100);
-  if (effDur < need) {
-    openGate('invalid', dur, sig.g, effDur);
-    return;
-  }
+  if (effDur < need) { openGate('invalid', dur, sig.g, effDur); return; }
 
   const an = $('analyzing');
   an.classList.add('show');
   const steps = ['正在切分教学环节时序…', '正在采集面部表情与视线信号…', '正在解析骨架姿态与手势轨迹…',
-    '正在分析语速节奏与留白停顿…', '正在比对历史训练原始指标…', '正在生成五维梯度评分…'];
+    '正在按四张评分表逐档取分…', '正在比对历史训练原始指标…', '正在生成时间戳评语与改进建议…'];
   let i = 0;
   const tick = setInterval(() => {
     $('anTxt').textContent = steps[Math.min(i, steps.length - 1)];
@@ -2046,55 +1786,55 @@ async function runAnalysis() {
   an.classList.remove('show');
 
   const sc = {
-    qh: scoreQinhe(sig.g),
-    kt: scoreKetang(sig.g),
-    bx: scoreSub('biaoxian', sig.g),
-    wd: scoreSub('wending', sig.g)
+    S: scoreDim('S', sig.g), I: scoreDim('I', sig.g),
+    L: scoreDim('L', sig.g), T: scoreDim('T', sig.g)
   };
-  const total4 = (sc.qh.score + sc.bx.score + sc.wd.score + sc.kt.score) / 4;
+  /* 综合教态得分 = 前四维等权平均（各 25%），改进度不计入 */
+  const overall4 = Math.round((sc.S.score + sc.I.score + sc.L.score + sc.T.score) / 4);
   updateVMeta();
 
-  const tmpSession = { id: STATE.hist.length + 1, name: STATE.videoName, total: Math.round(total4),
-    raw: sig.g, issues: [], risk: riskIndex(sig.g) };
-  // 先用不含改进度评语的方式确定本轮问题标签
+  /* 先用不含改进度评语的方式确定本轮问题标签（预警指标 code） */
   const preComments = buildComments(sig, sc, null);
-  tmpSession.issues = preComments.filter((c) => c.type === 'neg').map((c) => c.code);
-
-  const imp = scoreImprove(STATE.hist, tmpSession);
+  const issues = preComments.filter((c) => c.type === 'neg').map((c) => c.code);
+  const tmpSession = { id: STATE.hist.length + 1, name: STATE.videoName, total: overall4,
+    raw: sig.g, issues: issues, risk: riskIndex(sig.g) };
+  const imp = scoreImprove(STATE.hist, tmpSession, TH);
   const comments = buildComments(sig, sc, imp);
-  const overall = imp.available
-    ? Math.round((total4 * 4 + imp.score) / 5)
-    : Math.round(total4);
 
   const session = {
-    id: STATE.hist.length + 1,
-    name: STATE.videoName,
+    id: STATE.hist.length + 1, name: STATE.videoName,
     time: new Date().toLocaleString('zh-CN'),
-    duration: Math.round(dur),
-    effDuration: Math.round(effDur),
+    duration: Math.round(dur), effDuration: Math.round(effDur),
     teachRatio: Math.round(sig.g.teachRatio),
-    total: overall,
-    dims: { qinhe: sc.qh.score, biaoxian: sc.bx.score, wending: sc.wd.score, ketang: sc.kt.score,
-            gaijin: imp.available ? imp.score : null },
-    raw: sig.g, risk: riskIndex(sig.g), issues: tmpSession.issues
+    total: overall4,
+    dims: { S: sc.S.score, I: sc.I.score, L: sc.L.score, T: sc.T.score,
+            M: imp.available ? imp.score : null },
+    raw: sig.g, risk: riskIndex(sig.g), issues: issues
   };
   STATE.hist.push(session);
   saveHist(STATE.hist);
 
-  STATE.result = { sig, sc, imp, comments, session, overall };
+  STATE.result = { sig, sc, imp, comments, session, overall: overall4 };
   renderAll();
-  toast('测评完成 · 综合得分 ' + overall + ' 分');
+  if (window.AIM && window.AIM.SHELL) window.AIM.SHELL.renderHome();
+  toast('测评完成 · 综合得分 ' + overall4 + ' 分');
   $('scoreCard').scrollIntoView({ behavior: 'smooth', block: 'center' });
 }
 
 /* ==================== 渲染 ==================== */
-function renderAll() {
-  renderScore();
-  renderDims();
-  renderTimeline();
-  renderHist();
-  renderTrend();
+function animateNum(el, target) {
+  if (!el) return;
+  const reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (reduce) { el.textContent = target; return; }
+  const start = performance.now(), dur = 900, from = 0;
+  function f(now) {
+    const p = Math.min(1, (now - start) / dur), e = 1 - Math.pow(1 - p, 3);
+    el.textContent = Math.round(from + (target - from) * e);
+    if (p < 1) requestAnimationFrame(f);
+  }
+  requestAnimationFrame(f);
 }
+function renderAll() { renderScore(); renderDims(); renderTimeline(); renderHist(); renderTrend(); }
 
 function renderScore() {
   const r = STATE.result;
@@ -2102,28 +1842,31 @@ function renderScore() {
   const total = r.overall;
   $('totalScore').textContent = total;
   $('ringProg').style.strokeDashoffset = 395.8 * (1 - total / 100);
-  const tag = total >= 85 ? '教态表现优秀' : total >= 78 ? '教态表现良好' : total >= 60 ? '教态基本合格' : '教态待系统打磨';
-  $('totalTag').textContent = tag;
+  animateNum($('totalScore'), total);
+  if (window.AIM && window.AIM.PET) window.AIM.PET.onResult(r);
+  if (window.AIM && window.AIM.CHARTS) { window.AIM.CHARTS.renderCompare('last'); window.AIM.CHARTS.enhanceTrend(); }
+  const b = bandOf(total);
+  $('totalTag').textContent = '综合 ' + b.cn + ' · ' + b.tone;
   const impTxt = r.imp.available
-    ? '改进度：' + r.imp.band + '（' + r.imp.score + ' 分，对比上一轮 ' + r.imp.cmp.prevName + '）'
+    ? '改进度：' + r.imp.band + '（' + r.imp.score + ' 分，对比 ' + r.imp.cmp.prevName + '，不计入总分）'
     : '改进度：需累计 2 次以上训练记录后自动生成';
   const s = r.session;
   const durTxt = '有效试讲 ' + fmtT(s.effDuration || s.duration) + ' / 总时长 ' + fmtT(s.duration) +
     '（有效教学行为 ' + (s.teachRatio || 0) + '%）';
-  $('totalNote').textContent = '依据教资面试与田家炳杯竞赛标准 · 0 分起评 · 五维加权综合 · ' +
-    durTxt + ' · ' + impTxt;
+  $('totalNote').textContent = '四维等权平均（各 25%）· 区间梯度取档 · ' + durTxt + ' · ' + impTxt +
+    ' · 演示数据（真实识别就绪后自动修正表情 / 低头信号）';
 
   const bars = [
-    ['亲和力', r.sc.qh.score, '#7E9AAC'],
-    ['表现力', r.sc.bx.score, '#8FAAB8'],
-    ['稳定性', r.sc.wd.score, '#7E9AAC'],
-    ['课堂感', r.sc.kt.score, '#8FAAB8'],
-    ['改进度', r.imp.available ? r.imp.score : null, '#D68F5D']
+    ['面部神态行为', r.sc.S.score, '#38C976'],
+    ['教学交互行为', r.sc.I.score, '#3EBFF5'],
+    ['肢体手势行为', r.sc.L.score, '#FF786B'],
+    ['躯体姿态稳定性', r.sc.T.score, '#F5B73B'],
+    ['训练改进度', r.imp.available ? r.imp.score : null, '#A78BFA']
   ];
-  $('scBars').innerHTML = bars.map((b) =>
-    '<div class="sc-bar"><span class="nm">' + b[0] + '</span><div class="tr">' +
-    '<i class="fl" style="background:' + b[2] + ';width:0"></i></div>' +
-    '<span class="vv">' + (b[1] === null ? '--' : b[1]) + '</span></div>').join('');
+  $('scBars').innerHTML = bars.map((x) =>
+    '<div class="sc-bar"><span class="nm">' + x[0] + '</span><div class="tr">' +
+    '<i class="fl" style="background:' + x[2] + ';width:0"></i></div>' +
+    '<span class="vv">' + (x[1] === null ? '--' : x[1]) + '</span></div>').join('');
   requestAnimationFrame(() => {
     Array.from($('scBars').querySelectorAll('.fl')).forEach((el, idx) => {
       el.style.width = (bars[idx][1] === null ? 0 : bars[idx][1]) + '%';
@@ -2132,65 +1875,48 @@ function renderScore() {
   renderDetail();
 }
 
-/* ==================== 分项得分明细（看得懂分是怎么来的 / 丢在哪） ==================== */
+/* ==================== 分项得分明细（看得懂每一项得/丢分来源） ==================== */
 function renderDetail() {
   const r = STATE.result;
   const el = $('scDetail');
   if (!r) { el.classList.remove('show'); return; }
-  const COLOR = { qinhe: '#7E9AAC', biaoxian: '#8FAAB8', wending: '#7E9AAC', ketang: '#8FAAB8' };
-
-  const dims = [
-    { nm: '亲和力', score: r.sc.qh.score, kind: 'items', obj: r.sc.qh, color: COLOR.qinhe },
-    { nm: '表现力', score: r.sc.bx.score, kind: 'subs', obj: r.sc.bx, color: COLOR.biaoxian },
-    { nm: '稳定性', score: r.sc.wd.score, kind: 'subs', obj: r.sc.wd, color: COLOR.wending },
-    { nm: '课堂感', score: r.sc.kt.score, kind: 'items', obj: r.sc.kt, color: COLOR.ketang }
-  ];
+  const COLOR = { S: '#38C976', I: '#3EBFF5', L: '#FF786B', T: '#F5B73B' };
+  const dims = [['S', '面部神态行为'], ['I', '教学交互行为'], ['L', '肢体手势行为'], ['T', '躯体姿态稳定性']]
+    .map((x) => ({ key: x[0], nm: x[1], score: r.sc[x[0]].score, obj: r.sc[x[0]], color: COLOR[x[0]] }));
 
   let html = '<div class="sd-head"><h4>分项得分明细</h4>' +
-    '<span class="hint">点击维度展开，查看每一项的得分来源与丢分原因</span></div>';
-
+    '<span class="hint">按 4 张评分表档位逐项取分，点击维度展开每一项得分与扣分来源</span></div>';
   const losses = [];
-
   html += dims.map((d) => {
-    const rate = Math.round(d.score);
-    let body = '';
-    if (d.kind === 'items') {
-      body += '<div class="sd-item" style="color:var(--ink-3);font-size:11px;padding-bottom:7px">' +
-        '<span class="in">计分方式</span><span style="flex:1">0 分起评 · 加分项 ' + r1(d.obj.addSum) +
-        ' 分 − 扣分项 ' + r1(d.obj.subSum) + ' 分 · 有效行为系数 ×' + d.obj.vfac + '</span></div>';
-      d.obj.items.forEach((it) => {
-        const isAdd = it.type === 'add';
-        const pct = Math.round(clamp(it.val / (isAdd ? it.max : 16), 0, 1) * 100);
-        body += '<div class="sd-item ' + (isAdd ? 'add' : 'sub') + '">' +
-          '<span class="in">' + esc(it.nm) + (it.core ? '<span class="sd-core">核心</span>' : '') + '</span>' +
-          '<span class="ib"><i style="background:' + (isAdd ? '#8FAAB8' : '#C98B7E') + ';width:0" data-w="' +
-          (isAdd ? pct : Math.min(100, pct)) + '"></i></span>' +
-          '<span class="iv">' + (isAdd ? '+' + it.val + ' / ' + it.max : (it.hit ? '−' + it.val + ' 分' : '未扣分')) + '</span></div>' +
-          '<div style="font-size:10.5px;color:var(--ink-4);margin:-2px 0 4px 134px">' + esc(it.note) + '</div>';
-        if (!isAdd && it.hit) losses.push([d.nm + ' · ' + it.nm, it.val, it.note]);
-      });
-    } else {
-      d.obj.subs.forEach((s) => {
-        const gap = Math.round((25 - s.val) * 10) / 10;
-        body += '<div class="sd-item add">' +
-          '<span class="in">' + esc(s.nm) + '</span>' +
-          '<span class="ib"><i style="background:#8FAAB8;width:0" data-w="' + Math.round(s.val / 25 * 100) + '"></i></span>' +
-          '<span class="iv">+' + s.val + ' / 25</span></div>' +
-          '<div style="font-size:10.5px;color:var(--ink-4);margin:-2px 0 4px 134px">' +
-          '行为锚定等级：' + LEVEL_CN[s.lv] + ' · 达标度 ' + s.q + '%' +
-          (gap > 0.05 ? ' · 距满分还差 ' + gap + ' 分' : '') + '</div>';
-        if (gap > 2) losses.push([d.nm + ' · ' + s.nm, gap, '行为锚定等级：' + LEVEL_CN[s.lv] + '，距该项满分差 ' + gap + ' 分']);
-      });
-    }
-    return '<div class="sd-row" data-role="sdrow">' +
-      '<div class="sd-top" data-role="sdtop">' +
+    let body = '<div class="sd-item" style="color:var(--ink-3);font-size:11px;padding-bottom:7px">' +
+      '<span class="in">计分方式</span><span style="flex:1">各指标按实测值落入档位直接取档位分' +
+      (d.obj.fixSum ? ' · 修正项 ' + d.obj.fixSum + ' 分' : '') + '</span></div>';
+    d.obj.rows.forEach((it) => {
+      const pct = Math.round(it.val / it.weight * 100);
+      body += '<div class="sd-item ' + (it.gap === 0 ? 'add' : 'sub') + '">' +
+        '<span class="in">' + esc(it.code + ' ' + it.nm) + '</span>' +
+        '<span class="ib"><i style="background:' + (it.gap === 0 ? '#38C976' : '#FF786B') + ';width:0" data-w="' + pct + '"></i></span>' +
+        '<span class="iv">' + it.val + ' / ' + it.weight + '</span></div>' +
+        '<div style="font-size:10.5px;color:var(--ink-4);margin:-2px 0 4px 134px">' +
+        '实测 ' + r1(it.real) + it.unit + ' · ' + esc(it.desc) +
+        (it.gap > 0 ? ' · <b style="color:#E85D50">扣 ' + r1(it.gap) + ' 分</b>' : '') + '</div>';
+      if (it.gap > 0) losses.push([it.code + ' ' + it.nm, it.gap, it.desc]);
+    });
+    d.obj.fixes.forEach((fx) => {
+      if (fx.delta < 0) {
+        body += '<div class="sd-item sub"><span class="in">' + esc(fx.code + ' ' + fx.nm) + '</span>' +
+          '<span class="ib"><i style="background:#FF786B;width:0" data-w="100"></i></span>' +
+          '<span class="iv">' + fx.delta + ' 分</span></div>' +
+          '<div style="font-size:10.5px;color:var(--ink-4);margin:-2px 0 4px 134px">' + esc(fx.desc) + '</div>';
+        losses.push([fx.code + ' ' + fx.nm, -fx.delta, fx.desc]);
+      }
+    });
+    return '<div class="sd-row" data-role="sdrow"><div class="sd-top" data-role="sdtop">' +
       '<span class="nm">' + d.nm + '</span>' +
-      '<span class="mini"><i style="background:' + d.color + '" data-w="' + rate + '"></i></span>' +
-      '<span class="vv">' + d.score + '<small> /100 · ' + rate + '%</small></span>' +
-      '<span class="arw">▶</span></div>' +
-      '<div class="sd-body">' + body + '</div></div>';
+      '<span class="mini"><i style="background:' + d.color + '" data-w="' + d.score + '"></i></span>' +
+      '<span class="vv">' + d.score + '<small> /100 · ' + d.score + '%</small></span>' +
+      '<span class="arw">▶</span></div><div class="sd-body">' + body + '</div></div>';
   }).join('');
-
   losses.sort((a, b) => b[1] - a[1]);
   const top = losses.slice(0, 3);
   if (top.length) {
@@ -2198,53 +1924,39 @@ function renderDetail() {
       top.map((l, i) => (i + 1) + '. ' + esc(l[0]) + '　<b>' + r1(l[1]) + ' 分</b>　<span style="color:var(--ink-4)">' +
         esc(l[2]) + '</span>').join('<br>') + '</div>';
   } else {
-    html += '<div class="sd-foot">本次各维度均无明显扣分项，<b>继续保持当前教态水平</b>，可尝试加入板书、指读等更丰富的教学手势进一步提升。</div>';
+    html += '<div class="sd-foot">本次四项指标均达最高档，<b>表现优秀，继续保持</b>；可对照名师课例进一步打磨细节。</div>';
   }
-
   el.innerHTML = html;
   el.classList.add('show');
-
   el.querySelectorAll('[data-role="sdtop"]').forEach((h) => {
     h.addEventListener('click', () => {
       const row = h.closest('.sd-row');
       row.classList.toggle('open');
-      row.querySelectorAll('.sd-body [data-w]').forEach((b, k) => {
-        setTimeout(() => { b.style.width = b.dataset.w + '%'; }, 60 + k * 55);
+      row.querySelectorAll('.sd-body [data-w]').forEach((bb, k) => {
+        setTimeout(() => { bb.style.width = bb.dataset.w + '%'; }, 60 + k * 55);
       });
     });
   });
   requestAnimationFrame(() => {
-    el.querySelectorAll('.sd-top [data-w]').forEach((b) => { b.style.width = b.dataset.w + '%'; });
+    el.querySelectorAll('.sd-top [data-w]').forEach((bb) => { bb.style.width = bb.dataset.w + '%'; });
   });
 }
 
 function dimObj(key) {
   const r = STATE.result;
   if (!r) return null;
-  if (key === 'qinhe') return { score: r.sc.qh.score, lv: bandOf(r.sc.qh.score) };
-  if (key === 'ketang') return { score: r.sc.kt.score, lv: bandOf(r.sc.kt.score) };
-  if (key === 'biaoxian') return { score: r.sc.bx.score, lv: bandOf(r.sc.bx.score) };
-  if (key === 'wending') return { score: r.sc.wd.score, lv: bandOf(r.sc.wd.score) };
-  if (key === 'gaijin') return r.imp.available
+  if (r.sc[key]) return { score: r.sc[key].score, lv: bandOf(r.sc[key].score) };
+  if (key === 'M') return r.imp.available
     ? { score: r.imp.score, lv: { cn: r.imp.band, cls: r.imp.cls } }
     : { score: null, lv: { cn: '待积累数据', cls: 'lv-na' } };
   return null;
-}
-function bandOf(v) {
-  if (v >= 86) return { cn: '优秀', cls: 'lv-ex' };
-  if (v >= 76) return { cn: '良好', cls: 'lv-gd' };
-  if (v >= 60) return { cn: '合格', cls: 'lv-ps' };
-  return { cn: '待改进', cls: 'lv-wk' };
 }
 
 function renderDims() {
   const r = STATE.result;
   const grid = $('dimGrid');
   if (!r) {
-    grid.innerHTML = DIMS.map((d) =>
-      '<div class="card dim-card"><div class="dc-head"><div class="dc-ico" style="background:' + d.bg + ';color:' + d.color + '">' + d.icon + '</div>' +
-      '<div class="dc-main"><h3>' + d.name + '</h3><div class="dc-basis">' + d.basis + '</div></div>' +
-      '<div class="dc-right"><div class="dc-score">--<small> /100</small></div><span class="dc-lv lv-na">等待测评</span></div></div>' +
+    grid.innerHTML = DIMS.map((d) => ringHtml(d, null, '等待测评') +
       '<div class="dc-bar"><i style="background:' + d.color + '"></i></div>' +
       '<div class="dc-sum">' + d.intro + '</div><div class="dc-fold"><span class="left">完成测评后展开指标详情</span><span class="dc-arrow">▾</span></div></div>').join('');
     return;
@@ -2255,21 +1967,15 @@ function renderDims() {
     const posN = cmts.filter((c) => c.type === 'pos').length;
     const negN = cmts.filter((c) => c.type === 'neg').length;
     return '<div class="card dim-card" data-dim="' + d.key + '">' +
-      '<div class="dc-head" data-role="toggle">' +
-        '<div class="dc-ico" style="background:' + d.bg + ';color:' + d.color + '">' + d.icon + '</div>' +
-        '<div class="dc-main"><h3>' + d.name + '</h3><div class="dc-basis">' + d.basis + '</div></div>' +
-        '<div class="dc-right"><div class="dc-score">' + (o.score === null ? '--' : o.score) + '<small> /100</small></div>' +
-        '<span class="dc-lv ' + o.lv.cls + '">' + o.lv.cn + '</span></div>' +
-      '</div>' +
+      ringHtml(d, o.score, o.lv.cn, o.lv.cls) +
       '<div class="dc-bar"><i style="background:' + d.color + ';width:0" data-w="' + (o.score || 0) + '"></i></div>' +
       '<div class="dc-sum">' + dimSummary(d.key) + '</div>' +
       '<div class="dc-fold"><span class="left">正向 ' + posN + ' 项 · 待改进 ' + negN + ' 项</span>' +
-        '<span style="display:flex;align-items:center;gap:9px">' +
-        '<button class="mini-btn" data-role="drawer" data-dim="' + d.key + '">查看全部评语</button>' +
-        '<span class="dc-arrow">▾</span></span></div>' +
+      '<span style="display:flex;align-items:center;gap:9px">' +
+      (d.key !== 'M' ? '<button class="mini-btn" data-role="drawer" data-dim="' + d.key + '">查看全部评语</button>' : '') +
+      '<span class="dc-arrow">▾</span></span></div>' +
       '<div class="dc-body">' + dimBody(d.key) + '</div></div>';
   }).join('');
-
   requestAnimationFrame(() => {
     grid.querySelectorAll('.dc-bar i').forEach((el) => { el.style.width = el.dataset.w + '%'; });
   });
@@ -2278,11 +1984,9 @@ function renderDims() {
       const card = h.closest('.dim-card');
       const willOpen = !card.classList.contains('open');
       card.classList.toggle('open');
-      if (willOpen) {
-        requestAnimationFrame(() => {
-          card.querySelectorAll('.si-track i').forEach((el) => { el.style.width = el.dataset.w + '%'; });
-        });
-      }
+      if (willOpen) requestAnimationFrame(() => {
+        card.querySelectorAll('.si-track i').forEach((el) => { el.style.width = el.dataset.w + '%'; });
+      });
     });
   });
   grid.querySelectorAll('[data-role="drawer"]').forEach((b) => {
@@ -2290,95 +1994,148 @@ function renderDims() {
   });
 }
 
-function dimSummary(key) {
-  const r = STATE.result, g = r.sig.g;
-  const S = {
-    qinhe: '微笑占比 ' + g.smile.toFixed(0) + '% · 目光环视覆盖 ' + g.gazeSweep.toFixed(0) + '% · 低头看稿 ' + g.headDown.toFixed(0) + '% · 鼓励用语 ' + Math.round(g.encourageWords) + ' 次',
-    biaoxian: '情绪强度 ' + g.emotionIntensity.toFixed(0) + ' · 手势频率 ' + g.gestureFreq.toFixed(1) + ' 次/分 · 姿态变化度 ' + g.postureVariety.toFixed(0) + ' · 冗余小动作 ' + Math.round(g.fidgetCount) + ' 次',
-    wending: '重心波动 ' + g.centerSway.toFixed(0) + ' · 头部晃动 ' + g.headSway.toFixed(0) + ' · 视线游离 ' + g.gazeWander.toFixed(0) + '% · 抗干扰 ' + g.calmOnPause.toFixed(0),
-    ketang: '语速波动 ' + g.rateVar.toFixed(1) + ' · 提问留白 ' + g.pauseRatio.toFixed(0) + '% · 交互暗示 ' + Math.round(g.interactCues) + ' 次 · 情绪匹配 ' + g.emotionMatch.toFixed(0),
-    gaijin: r.imp.available
-      ? '对比上一轮「' + r.imp.cmp.prevName + '」：风险值下降 ' + r.imp.cmp.dropRate + ' · 建议落实率 ' + r.imp.cmp.fixRate + '% · 综合分变化 ' + (r.imp.cmp.scoreDelta > 0 ? '+' : '') + r.imp.cmp.scoreDelta
-      : '本维度不做单条视频独立打分，需依赖历史多轮训练原始指标库做跨场次纵向对比分析。'
-  };
-  return S[key];
+/* 第 1 层：维度总分 + 等级徽章 + 一键环形进度条 */
+function ringHtml(d, score, lvCn, lvCls) {
+  const C = 2 * Math.PI * 22;
+  const off = score === null ? C : C * (1 - score / 100);
+  return '<div class="dc-head" data-role="toggle">' +
+    '<div class="dc-ico" style="background:' + d.bg + ';color:' + d.color + '">' + d.icon + '</div>' +
+    '<div class="dc-main"><h3>' + d.name + '</h3><div class="dc-basis">' + d.basis + '</div></div>' +
+    '<div class="dc-ring-wrap"><svg viewBox="0 0 52 52" class="dc-ring">' +
+    '<circle cx="26" cy="26" r="22" fill="none" stroke="#EFF1F2" stroke-width="4"/>' +
+    '<circle cx="26" cy="26" r="22" fill="none" stroke="' + d.color + '" stroke-width="4" stroke-linecap="round" ' +
+    'stroke-dasharray="' + C.toFixed(1) + '" stroke-dashoffset="' + off.toFixed(1) + '"/>' +
+    '</svg><span class="dc-ring-num">' + (score === null ? '--' : score) + '</span></div>' +
+    '<div class="dc-right"><span class="dc-lv ' + (lvCls || 'lv-na') + '">' + lvCn + '</span></div></div>';
 }
 
-function dimBody(key) {
+function dimSummary(key) {
   const r = STATE.result, g = r.sig.g;
+  if (key === 'M') {
+    return r.imp.available
+      ? '对比「' + r.imp.cmp.prevName + '」：风险值 ' + r.imp.cmp.prevRisk + ' → ' + r.imp.cmp.curRisk +
+        ' · 建议落实率 ' + r.imp.cmp.fixRate + '% · 综合分变化 ' + (r.imp.cmp.scoreDelta > 0 ? '+' : '') + r.imp.cmp.scoreDelta
+      : '本维度不做单条视频独立打分，需依赖历史多轮训练原始指标库做跨场次纵向对比分析。';
+  }
+  const o = r.sc[key];
+  return o.rows.map((x) => x.code + ' ' + r1(x.real) + x.unit + '→' + x.val + '分').join(' · ') +
+    (o.fixSum ? ' · 修正 ' + o.fixSum + ' 分' : '');
+}
+
+/* 展开后 6 层信息：总分环形 / 子指标明细表 / AI 原始信号 / 时间戳评语 / 可执行建议 / 名师对标 */
+function dimBody(key) {
+  const r = STATE.result;
+  if (key === 'M') return dimBodyProgress(r);
+  const obj = r.sc[key];
+  const cmts = r.comments.filter((c) => c.dim === key);
   let html = '';
-  if (key === 'biaoxian' || key === 'wending') {
-    const obj = key === 'biaoxian' ? r.sc.bx : r.sc.wd;
-    html += obj.subs.map((s) =>
-      '<div class="sub-item"><div class="si-top"><span class="nm">' + s.nm + '</span>' +
-      '<span class="vv">' + s.val + ' / 25 · <span class="dc-lv ' + LEVEL_CLS[s.lv] + '" style="margin:0">' + LEVEL_CN[s.lv] + '</span></span></div>' +
-      '<div class="si-track"><i style="background:linear-gradient(90deg,#8FAAB8,#5F8298);width:0" data-w="' + Math.round(s.val / 25 * 100) + '"></i></div>' +
-      '<div class="si-desc">' + s.sd.lv[s.lv].d + '</div>' +
-      '<div class="si-sig"><b>AI 识别信号</b><span>' + s.sd.sig + '</span></div>' +
-      '<div class="si-tip">训练改进建议：' + s.sd.tip + '</div></div>').join('');
-  } else if (key === 'qinhe' || key === 'ketang') {
-    const obj = key === 'qinhe' ? r.sc.qh : r.sc.kt;
-    const adds = obj.items.filter((x) => x.type === 'add');
-    const subs = obj.items.filter((x) => x.type === 'sub');
-    html += '<div class="sub-item"><div class="si-top"><span class="nm">0 分起评 · 权重化梯度计分明细</span>' +
-      '<span class="vv">' + obj.score + ' / 100</span></div>' +
-      '<div class="si-desc" style="margin-top:6px">总分从 0 开始累计：鼓励类行为按<b>持续占比阶梯加分</b>，' +
-      '核心硬性不良行为（长时间低头 / 封闭体态 / 否定式语言）按<b>区间梯度高权重扣分</b>，' +
-      '不做二元合格判定，贴合教资面试评委打分习惯。</div>' +
-      '<div class="si-sig" style="margin-top:7px"><b>计分构成</b><span>加分项合计 ' + obj.addSum +
-      ' 分　扣分项合计 ' + obj.subSum + ' 分　有效教学行为系数 ×' + obj.vfac + '</span></div>' +
-      '<div style="margin-top:9px;font-size:11.5px;color:var(--ok);font-weight:600">加分项（持续占比 / 频次阶梯）</div>' +
-      adds.map((it) =>
-        '<div class="si-sig" style="margin-top:4px"><b>·</b><span>' + esc(it.nm) +
-        '　+' + it.val + ' / ' + it.max + '　<span style="color:var(--ink-4)">' + esc(it.note) + '</span></span></div>').join('') +
-      '<div style="margin-top:9px;font-size:11.5px;color:var(--bad);font-weight:600">扣分项（区间梯度 · 越严重扣越多）</div>' +
-      subs.map((it) =>
-        '<div class="si-sig" style="margin-top:4px"><b>·</b><span>' + esc(it.nm) +
-        (it.core ? '<span class="sd-core">核心</span>' : '') +
-        '　<span style="color:' + (it.hit ? '#B07262' : 'var(--ink-4)') + '">' +
-        (it.hit ? '−' + it.val + ' 分' : '未扣分') + '</span>　<span style="color:var(--ink-4)">' +
-        esc(it.note) + '</span></span></div>').join('') +
+
+  /* 第 2 层：子指标明细表（指标名 / 实测值 / 档位分 / 权重 / 扣分 / 状态色） */
+  html += '<div class="sub-item"><div class="si-top"><span class="nm">子指标明细表（区间梯度取档）</span>' +
+    '<span class="vv">' + obj.score + ' / 100 · ' + bandOf(obj.score).cn + '</span></div>' +
+    '<div class="sd-table"><div class="sdt-h"><span>指标</span><span>实测值</span><span>档位分</span><span>权重</span><span>扣分</span><span>状态</span></div>' +
+    obj.rows.map((x) =>
+      '<div class="sdt-r"><span class="sdt-code">' + x.code + '</span>' +
+      '<span>' + r1(x.real) + x.unit + '</span>' +
+      '<span><b>' + x.val + '</b></span><span>' + x.weight + '</span>' +
+      '<span class="' + (x.gap > 0 ? 'sdt-loss' : '') + '">' + (x.gap > 0 ? '−' + r1(x.gap) : '0') + '</span>' +
+      '<span><i class="sdt-dot ' + x.status + '"></i></span></div>').join('') +
+    obj.fixes.map((fx) =>
+      '<div class="sdt-r sdt-fix"><span class="sdt-code">' + fx.code + '</span>' +
+      '<span style="grid-column:span 2;text-align:left">' + esc(fx.desc) + '</span><span>修正</span>' +
+      '<span class="' + (fx.delta < 0 ? 'sdt-loss' : '') + '">' + (fx.delta < 0 ? fx.delta : '0') + '</span>' +
+      '<span><i class="sdt-dot ' + (fx.delta < 0 ? 'warn' : 'good') + '"></i></span></div>').join('') +
+    '</div><div class="si-desc" style="margin-top:6px">按实测值落入哪一档直接取对应档位分，连续取档不叠加扣分；' +
+    (obj.fixSum ? '修正项合计 ' + obj.fixSum + ' 分（只对已得档位分扣减，不额外加分）。' : '本维度无修正项扣分。') + '</div></div>';
+
+  /* 第 3 层：AI 原始信号说明（AI 看到了什么） */
+  html += '<div class="sub-item"><div class="si-top"><span class="nm">AI 原始信号说明（这一项 AI 看到了什么）</span></div>' +
+    obj.rows.map((x) => '<div class="si-sig" style="margin-top:5px"><b>' + x.code + '</b><span>' + esc(x.sig) +
+      ' → 实测 <b>' + r1(x.real) + x.unit + '</b>，' + esc(x.desc) + '</span></div>').join('') +
+    obj.fixes.map((fx) => '<div class="si-sig" style="margin-top:5px"><b>' + fx.code + '</b><span>' + esc(fx.sig) +
+      ' → ' + esc(fx.desc) + '</span></div>').join('') +
+    '</div>';
+
+  /* 第 4 层：时间戳评语（点击跳转视频片段） */
+  const posC = cmts.filter((c) => c.type === 'pos'), negC = cmts.filter((c) => c.type === 'neg');
+  if (posC.length || negC.length) {
+    html += '<div class="sub-item"><div class="si-top"><span class="nm">时间戳评语（点击橙色时间戳跳转对应片段）</span></div>' +
+      '<div class="cmt-list">' + cmts.slice(0, 4).map((c) => cmtHtml(c, key)).join('') + '</div>' +
+      (cmts.length > 4 ? '<div style="font-size:11.5px;color:var(--ink-4);margin-top:8px">共 ' + cmts.length + ' 条，点击「查看全部评语」展开完整清单</div>' : '') +
+      '</div>';
+  }
+
+  /* 第 5 层：改进建议（每维度最多 2 条可执行动作指令） */
+  const advices = negC.filter((c) => c.tip).slice(0, 2);
+  if (advices.length) {
+    html += '<div class="sub-item"><div class="si-top"><span class="nm">可执行改进建议（最多 2 条）</span></div>' +
+      advices.map((c, i) => '<div class="si-tip" style="margin-top:6px">' + (i + 1) + '. ' + esc(c.tip) +
+        ' <span class="ts" data-seek="' + c.start + '">' + fmtT(c.start) + '-' + fmtT(c.end) + '</span></div>').join('') +
       '</div>';
   } else {
-    const imp = r.imp;
-    if (!imp.available) {
-      html += '<div class="sub-item"><div class="si-desc" style="padding:8px 0">' + imp.reason +
-        '<br><br>每完成一轮测评，系统会自动留存该轮全部原始指标（亲和力、课堂感、表现力、稳定性数值 + 问题标签集合 + 得分），为改进度分析提供底层数据源。</div></div>';
-    } else {
-      const c = imp.cmp;
-      html += '<div class="sub-item"><div class="si-top"><span class="nm">本轮 vs 上一轮（样本 #' + c.prevId + '）</span>' +
-        '<span class="vv">' + imp.score + ' / 100 · ' + imp.band + '</span></div>' +
-        '<div class="si-desc" style="margin-top:6px">行为风险值：上一轮 ' + c.prevRisk + ' → 本轮 ' + c.curRisk +
-        '（下降 ' + c.dropRate + '）；综合得分变化 ' + (c.scoreDelta > 0 ? '+' : '') + c.scoreDelta + ' 分；' +
-        '历史建议落实率 ' + c.fixRate + '%；旧问题复发 ' + c.relapse + ' 项；本轮新增 ' + c.newIssue + ' 项。</div>' +
-        '<div class="si-sig"><b>判定区间</b><span>显著进步 / 小幅进步 / 基本无变化 / 小幅倒退 / 明显倒退（按改善幅度、落实率、复发率综合计算）</span></div></div>';
-      if (STATE.hist.length >= 2) {
-        const prev = STATE.hist[STATE.hist.length - 2];
-        html += '<div class="sub-item"><div class="si-top"><span class="nm">跨场次指标纵向对比</span></div>' +
-          [['低头看稿占比', 'headDown'], ['抱臂封闭体态', 'armCross'], ['皱眉累计', 'frown'],
-           ['视线游离', 'gazeWander'], ['语速波动', 'rateVar']].map((p) =>
-          '<div class="si-sig" style="margin-top:4px"><b>' + p[0] + '</b><span>上一轮 ' +
-          (prev.raw[p[1]] || 0).toFixed(1) + ' → 本轮 ' + (g[p[1]] || 0).toFixed(1) + '</span></div>').join('') +
-          '</div>';
-      }
-    }
+    html += '<div class="sub-item"><div class="si-top"><span class="nm">保持建议</span></div>' +
+      '<div class="si-tip">本维度各项均已达标，保持当前习惯即可；可对照下方名师课例继续打磨细节。</div></div>';
   }
-  // 评语预览
-  const cmts = r.comments.filter((c) => c.dim === key);
-  if (cmts.length) {
-    html += '<div class="sub-item"><div class="si-top"><span class="nm">AI 评语（绑定视频时间戳，点击可跳转）</span></div>' +
-      '<div class="cmt-list">' + cmts.slice(0, 2).map((c) => cmtHtml(c, key)).join('') + '</div>' +
-      (cmts.length > 2 ? '<div style="font-size:11.5px;color:var(--ink-4);margin-top:8px">共 ' + cmts.length + ' 条，点击「查看全部评语」展开完整清单</div>' : '') +
-      '</div>';
-  }
-  // 名师示范入口
+
+  /* 第 6 层：名师对标（1 位特级教师 + 课例 + 出现时段 + 观察什么） */
   const ms = MASTERS[key] || [];
   if (ms.length) {
-    html += '<div class="sub-item"><div class="si-top"><span class="nm">特级教师示范参考</span></div>' +
-      '<div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:8px">' +
-      ms.slice(0, 3).map((m, i) => '<button class="btn-master" data-mid="' + midOf(m) + '">' +
-        '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7-10-7-10-7z"/><circle cx="12" cy="12" r="3"/></svg>' +
-        m.who + '</button>').join('') + '</div></div>';
+    const m = ms[0];
+    html += '<div class="sub-item"><div class="si-top"><span class="nm">名师对标</span></div>' +
+      '<div class="si-sig" style="margin-top:6px"><b>' + esc(m.who) + '</b><span>' + esc(m.tag) +
+      ' · 出现时段：' + esc(m.min) + '</span></div>' +
+      '<div class="si-desc" style="margin-top:4px">' + esc(m.desc) + '</div>' +
+      '<div class="si-tip" style="margin-top:5px">我要观察什么：' + esc(m.point) + '</div>' +
+      '<div style="margin-top:9px"><button class="btn-master" data-mid="' + midOf(m) + '">' +
+      '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7-10-7-10-7z"/><circle cx="12" cy="12" r="3"/></svg>' +
+      '查看名师示范：' + esc(m.who) + '</button></div></div>';
+  }
+  return html;
+}
+
+function dimBodyProgress(r) {
+  let html = '';
+  const imp = r.imp;
+  if (!imp.available) {
+    return '<div class="sub-item"><div class="si-desc" style="padding:8px 0">' + imp.reason +
+      '<br><br>每完成一轮测评，系统会自动留存该轮全部原始指标（四维各子指标实测值 + 预警问题标签 + 风险值 + 得分），为改进度分析提供底层数据源。</div></div>';
+  }
+  const c = imp.cmp;
+  html += '<div class="sub-item"><div class="si-top"><span class="nm">本周 vs 上周对比（本轮 vs ' + esc(c.prevName) + '）</span>' +
+    '<span class="vv">' + imp.score + ' / 100 · ' + imp.band + '</span></div>' +
+    '<div class="si-desc" style="margin-top:6px">综合分 ' + c.prevTotal + ' → ' + c.curTotal +
+    '（' + (c.scoreDelta > 0 ? '+' : '') + c.scoreDelta + ' 分）· 行为风险值 ' + c.prevRisk + ' → ' + c.curRisk +
+    '（下降 ' + c.dropRate + '）· 建议落实率 ' + c.fixRate + '%。改进度单独展示，不计入综合总分。</div></div>';
+  /* 已改善 / 仍待改 / 新出现 三类问题清单 */
+  const groups = [
+    ['已改善', c.fixed, 'good'], ['仍待改', c.stillOpen, 'warn'], ['新出现', c.newList, 'bad']
+  ];
+  html += '<div class="sub-item"><div class="si-top"><span class="nm">问题改善清单</span></div>' +
+    groups.map((g) => '<div class="si-sig" style="margin-top:5px"><b>' + g[0] + '（' + g[1].length + '）</b><span>' +
+      (g[1].length ? g[1].map((x) => esc(x)).join('、') : '无') + '</span></div>').join('') +
+    '</div>';
+  /* 跨场次指标纵向对比 */
+  if (STATE.hist.length >= 2) {
+    const prev = STATE.hist[STATE.hist.length - 2], g = r.sig.g;
+    html += '<div class="sub-item"><div class="si-top"><span class="nm">跨场次原始指标纵向对比</span></div>' +
+      [['微笑占比','smile','%'],['低头占比','headDown','%'],['环视频次','gazeFreq','次/分'],
+       ['重心波动','swayCm','cm'],['头部抖动','headJitter','次/秒'],['不必要晃动','bodySway','%']].map((p) =>
+        '<div class="si-sig" style="margin-top:4px"><b>' + p[0] + '</b><span>上一轮 ' +
+        r1(prev.raw[p[1]] || 0) + p[2] + ' → 本轮 ' + r1(g[p[1]] || 0) + p[2] + '</span></div>').join('') +
+      '</div>';
+  }
+  const cmts = r.comments.filter((c) => c.dim === 'M');
+  if (cmts.length) html += '<div class="sub-item"><div class="cmt-list">' + cmts.map((c) => cmtHtml(c, 'M')).join('') + '</div></div>';
+  const ms = MASTERS.M || [];
+  if (ms.length) {
+    const m = ms[0];
+    html += '<div class="sub-item"><div class="si-top"><span class="nm">名师对标</span></div>' +
+      '<div class="si-sig" style="margin-top:6px"><b>' + esc(m.who) + '</b><span>' + esc(m.tag) + ' · ' + esc(m.min) + '</span></div>' +
+      '<div class="si-desc" style="margin-top:4px">' + esc(m.desc) + '</div>' +
+      '<div class="si-tip" style="margin-top:5px">我要观察什么：' + esc(m.point) + '</div>' +
+      '<div style="margin-top:9px"><button class="btn-master" data-mid="' + midOf(m) + '">' +
+      '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7-10-7-10-7z"/><circle cx="12" cy="12" r="3"/></svg>' +
+      '查看名师示范：' + esc(m.who) + '</button></div></div>';
   }
   return html;
 }
@@ -2396,12 +2153,13 @@ function cmtHtml(c, dimKey) {
   return '<div class="cmt"><div class="cmt-top">' +
     '<span class="cmt-code' + (isNeg ? ' neg' : '') + '">' + c.code + '</span>' +
     '<span class="cmt-type">' + (isNeg ? '待改进' : '正向亮点') + '</span>' + ts +
-    '<span class="cmt-type">' + esc(c.title) + '</span></div>' +
+    '<span class="cmt-type">' + esc(c.trigger || c.title) + '</span></div>' +
     '<div class="cmt-text">' + esc(text) + '</div>' +
     '<div class="cmt-sig">AI 识别信号：' + esc(c.sig) + '</div>' +
-    (c.tip ? '<div class="cmt-sig" style="color:var(--apricot-deep)">训练改进建议：' + esc(c.tip) + '</div>' : '') +
+    (c.tip ? '<div class="cmt-sig" style="color:var(--apricot-deep)">可执行动作：' + esc(c.tip) + '</div>' : '') +
     mBtn + '</div>';
 }
+
 
 /* 时间戳跳转 */
 document.addEventListener('click', (e) => {
@@ -2410,6 +2168,7 @@ document.addEventListener('click', (e) => {
     const v = $('player');
     if (!v.src) return;
     setTab('file');
+    if (window.AIM && window.AIM.SHELL) window.AIM.SHELL.go('measure');
     v.currentTime = parseFloat(t.dataset.seek);
     v.play().catch(() => {});
     closeDrawer();
@@ -2436,6 +2195,7 @@ function renderTimeline() {
     el.addEventListener('click', () => {
       const v = $('player');
       setTab('file');
+      if (window.AIM && window.AIM.SHELL) window.AIM.SHELL.go('measure');
       v.currentTime = c.start;
       v.play().catch(() => {});
       Array.from(track.querySelectorAll('.tl-mark')).forEach((m) => m.classList.remove('act'));
@@ -2475,7 +2235,7 @@ function renderMasters(key) {
     });
   });
 }
-renderMasters('qinhe');
+renderMasters('S');
 
 /* 名师示范弹窗 */
 function openMaster(m) {
@@ -2534,9 +2294,10 @@ $('mask').addEventListener('click', () => { closeDrawer(); closeModal(); });
 /* ==================== 历史档案 & 趋势 ==================== */
 function renderHist() {
   const list = $('histList');
-  const h = STATE.hist;
+  const filter = (window.AIM && window.AIM.SHELL) ? window.AIM.SHELL.getHistFilter() : 'all';
+  const h = (window.AIM && window.AIM.SHELL) ? window.AIM.SHELL.filterHist(STATE.hist) : STATE.hist;
   if (!h.length) {
-    list.innerHTML = '<div class="empty-tip">暂无训练记录<br>完成一次 AI 测评后，本轮全部原始指标会自动留存</div>';
+    list.innerHTML = '<div class="empty-tip">' + (filter === 'all' ? '暂无训练记录<br>完成一次 AI 测评后，本轮全部原始指标会自动留存' : '该维度筛选下暂无训练记录') + '</div>';
     return;
   }
   list.innerHTML = h.slice().reverse().map((s) =>
@@ -2544,8 +2305,12 @@ function renderHist() {
     '<div class="hi-main"><div class="t">' + esc(s.name) + '</div>' +
     '<div class="d">' + esc(s.time) + ' · 时长 ' + fmtT(s.duration) + ' · 问题标签 ' + (s.issues || []).length + ' 项</div></div>' +
     '<div class="hi-score">' + s.total + '</div>' +
-    '<div class="hi-ops"><button class="mini-btn" data-exp="' + s.id + '">导出</button>' +
+    '<div class="hi-ops"><button class="mini-btn" data-det="' + s.id + '">详情</button>' +
+    '<button class="mini-btn" data-exp="' + s.id + '">导出</button>' +
     '<button class="mini-btn" data-del="' + s.id + '">删除</button></div></div>').join('');
+  list.querySelectorAll('[data-det]').forEach((b) => b.addEventListener('click', () => {
+    if (window.AIM && window.AIM.SHELL) window.AIM.SHELL.showDetail(b.dataset.det);
+  }));
   list.querySelectorAll('[data-exp]').forEach((b) => b.addEventListener('click', () => {
     const s = h.find((x) => x.id == b.dataset.exp);
     const txt = JSON.stringify(s, null, 2);
@@ -2570,7 +2335,7 @@ function renderTrend() {
   $('trendTip').textContent = h.length ? '共 ' + h.length + ' 次训练' : '';
   const W = 320, H = 210, pl = 34, pr = 14, pt = 18, pb = 26;
   if (h.length < 1) {
-    svg.innerHTML = '<text x="' + (W / 2) + '" y="' + (H / 2) + '" text-anchor="middle" fill="#AEB9C1" font-size="11">完成 1 次测评后显示趋势曲线</text>';
+    svg.innerHTML = '<text x="' + (W / 2) + '" y="' + (H / 2) + '" text-anchor="middle" fill="#A6C0CC" font-size="11">完成 1 次测评后显示趋势曲线</text>';
     return;
   }
   const vals = h.map((s) => s.total);
@@ -2579,18 +2344,18 @@ function renderTrend() {
   const ys = (v) => pt + (1 - (v - min) / (max - min)) * (H - pt - pb);
   let g = '';
   [0, 25, 50, 75, 100].forEach((v) => {
-    g += '<line x1="' + pl + '" y1="' + ys(v) + '" x2="' + (W - pr) + '" y2="' + ys(v) + '" stroke="#EFECE6" stroke-width="1"/>' +
-      '<text x="' + (pl - 7) + '" y="' + (ys(v) + 3.5) + '" text-anchor="end" fill="#AEB9C1" font-size="9">' + v + '</text>';
+    g += '<line x1="' + pl + '" y1="' + ys(v) + '" x2="' + (W - pr) + '" y2="' + ys(v) + '" stroke="#E4F3F8" stroke-width="1"/>' +
+      '<text x="' + (pl - 7) + '" y="' + (ys(v) + 3.5) + '" text-anchor="end" fill="#A6C0CC" font-size="9">' + v + '</text>';
   });
   const pts = vals.map((v, i) => xs(i) + ',' + ys(v)).join(' ');
-  g += '<polyline points="' + pts + '" fill="none" stroke="#7E9AAC" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>';
+  g += '<polyline points="' + pts + '" fill="none" stroke="#38C976" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>';
   if (h.length > 1) {
-    g += '<polygon points="' + pts + ' ' + xs(h.length - 1) + ',' + ys(0) + ' ' + xs(0) + ',' + ys(0) + '" fill="rgba(143,170,184,.12)"/>';
+    g += '<polygon points="' + pts + ' ' + xs(h.length - 1) + ',' + ys(0) + ' ' + xs(0) + ',' + ys(0) + '" fill="rgba(56,201,118,.14)"/>';
   }
   vals.forEach((v, i) => {
-    g += '<circle cx="' + xs(i) + '" cy="' + ys(v) + '" r="3.4" fill="#fff" stroke="#D68F5D" stroke-width="2"/>' +
-      '<text x="' + xs(i) + '" y="' + (ys(v) - 9) + '" text-anchor="middle" fill="#2E3A45" font-size="10">' + v + '</text>' +
-      '<text x="' + xs(i) + '" y="' + (H - 8) + '" text-anchor="middle" fill="#AEB9C1" font-size="9">#' + h[i].id + '</text>';
+    g += '<circle cx="' + xs(i) + '" cy="' + ys(v) + '" r="3.4" fill="#fff" stroke="#FF786B" stroke-width="2"/>' +
+      '<text x="' + xs(i) + '" y="' + (ys(v) - 9) + '" text-anchor="middle" fill="#173B4A" font-size="10">' + v + '</text>' +
+      '<text x="' + xs(i) + '" y="' + (H - 8) + '" text-anchor="middle" fill="#A6C0CC" font-size="9">#' + h[i].id + '</text>';
   });
   svg.innerHTML = g;
 }
@@ -2636,7 +2401,7 @@ $('thReset').addEventListener('click', () => {
   toast('已恢复默认阈值');
 });
 $('thSave').addEventListener('click', () => {
-  localStorage.setItem('ai_mirror_th', JSON.stringify(TH));
+  localStorage.setItem('aimirror_th', JSON.stringify(TH));
   updateVMeta();
   toast('阈值已保存到本地，下次测评生效');
 });
@@ -2667,11 +2432,124 @@ $('thSave').addEventListener('click', () => {
 })();
 $('dataPanel').style.display = 'none';
 
+
+/* ==================== ?debug=1 算分自测页 ==================== */
+(function () {
+  if (!/[?&]debug=1(?:&|$)/.test(location.search)) return;
+  $('dbgPage').hidden = false;
+  const grid = $('dbgGrid'), totalEl = $('dbgTotal');
+  /* 默认填入 Sheet3 自带示例值 */
+  let g = {
+    smile:32, headDown:41, tense:25, faceCam:78,
+    gazeFreq:4.8, gazeDirs:3, turnCount:2, turnFull:'整体转身', leanAsk:55,
+    gestureFreq:2.4, gestureAmp:'适中', badPosture:18, leanListen:42, jitter:8,
+    swayCm:4.2, headJitter:0.8, bodySway:12, footOffset:8, stepCount:1.2
+  };
+  const EX1 = Object.assign({}, g);
+  /* 用户提供的躯体姿态对账样本（Sheet3 示例值） */
+  const EX2 = Object.assign({}, g, {
+    swayCm:4.2, headJitter:0.8, bodySway:12, footOffset:8, stepCount:1.2
+  });
+  const FIX_KEYS = {
+    gazeDirs: { type:'num', min:1, max:3, step:1 },
+    turnFull: { type:'sel', opts:['整体转身','仅转上半身'] },
+    gestureAmp: { type:'sel', opts:['适中','偏小','偏大'] },
+    stepCount: { type:'num', min:0, max:20, step:0.1 }
+  };
+  function render() {
+    grid.innerHTML = '';
+    ['S','I','L','T'].forEach((dk) => {
+      const dim = DIMS.find((d) => d.key === dk);
+      const card = document.createElement('div');
+      card.className = 'dbg-card';
+      let h = '<h3><span>' + dk + ' · ' + dim.name + '</span><span class="dbg-score" id="dbgS_' + dk + '"></span></h3>';
+      TABLES[dk].forEach((it) => {
+        h += '<div class="dbg-row"><span class="dbg-nm" title="' + esc(it.sig) + '">' + it.code + ' ' + esc(it.nm) + '</span>' +
+             '<input data-k="' + it.key + '" type="number" step="0.1" value="' + g[it.key] + '">' +
+             '<span class="dbg-tier" id="dt_' + it.code + '"></span><span class="dbg-gap" id="dg_' + it.code + '"></span></div>';
+      });
+      (FIXES[dk] || []).forEach((fx) => {
+        const fk = fx.key, cfg = FIX_KEYS[fk];
+        let ctrl;
+        if (cfg.type === 'sel') {
+          ctrl = '<select data-k="' + fk + '">' + cfg.opts.map((o) =>
+            '<option value="' + o + '"' + (g[fk] === o ? ' selected' : '') + '>' + o + '</option>').join('') + '</select>';
+        } else {
+          ctrl = '<input data-k="' + fk + '" type="number" min="' + cfg.min + '" max="' + cfg.max + '" step="' + cfg.step + '" value="' + g[fk] + '">';
+        }
+        h += '<div class="dbg-fix"><span>' + fx.code + ' ' + esc(fx.nm) + '</span>' + ctrl +
+             '<span class="dbg-delta" id="df_' + fx.code + '"></span></div>';
+      });
+      card.innerHTML = h;
+      grid.appendChild(card);
+    });
+    cardBind();
+    calc();
+  }
+  function cardBind() {
+    grid.querySelectorAll('[data-k]').forEach((el) => {
+      const ev = el.tagName === 'SELECT' ? 'change' : 'input';
+      el.addEventListener(ev, () => {
+        const k = el.getAttribute('data-k');
+        g[k] = el.tagName === 'SELECT' ? el.value : (el.value === '' ? 0 : parseFloat(el.value));
+        calc();
+      });
+    });
+  }
+  function calc() {
+    const sc = {
+      S: scoreDim('S', g), I: scoreDim('I', g),
+      L: scoreDim('L', g), T: scoreDim('T', g)
+    };
+    ['S','I','L','T'].forEach((dk) => {
+      const obj = sc[dk], lv = bandOf(obj.score);
+      $('dbgS_' + dk).innerHTML = obj.score + ' <span class="lv ' + lv.cls + '" style="font-size:11px;font-weight:600;padding:2px 8px;border-radius:999px">' + lv.cn + '</span>';
+      obj.rows.forEach((r) => {
+        $('dt_' + r.code).textContent = r.val + ' 分';
+        $('dg_' + r.code).textContent = r.gap > 0 ? '扣 ' + r.gap : '满分';
+      });
+      obj.fixes.forEach((f) => {
+        $('df_' + f.code).textContent = f.delta === 0 ? '0' : (f.delta + ' 分');
+      });
+    });
+    const total = scoreTotal(sc), lv = bandOf(total);
+    totalEl.innerHTML = '<span>综合教态得分</span><span class="big">' + total + '</span>' +
+      '<span class="lv ' + lv.cls + '" style="background:' + ({ex:'#4ECDC4',gd:'#8FD3F4',ps:'#FFC857',wk:'#FF8FA3'}[lv.cls] || '#E5EDF2') + ';color:#2F4858">' + lv.cn + '</span>' +
+      '<span class="formula">= (S ' + sc.S.score + ' + I ' + sc.I.score + ' + L ' + sc.L.score + ' + T ' + sc.T.score + ') / 4</span>';
+  }
+  $('dbgEx1').addEventListener('click', () => { g = Object.assign({}, EX1); render(); });
+  $('dbgEx2').addEventListener('click', () => { g = Object.assign({}, EX2); render(); });
+  $('dbgClose').addEventListener('click', () => { location.href = location.pathname; });
+  render();
+})();
+
 /* ==================== 初始化 ==================== */
 renderDims();
 renderHist();
 renderTrend();
 setTab('file');
+if (window.AIM && window.AIM.CHARTS) window.AIM.CHARTS.enhanceTrend();
 </script>
+
+<div class="dbg-page" id="dbgPage" hidden>
+  <div class="dbg-wrap">
+    <div class="dbg-hd">
+      <div><h2>算分自测页 · ?debug=1</h2>
+        <div class="dbg-sub">直接输入实测值，实时核对每项档位分、修正扣分、维度总分与等级；与 4 张评分表 Sheet2 / Sheet3 逐行对账</div></div>
+      <div class="dbg-btns">
+        <button class="btn btn-mist btn-sm" id="dbgEx1">载入示例1（4表明细）</button>
+        <button class="btn btn-mist btn-sm" id="dbgEx2">载入示例2（躯体姿态对账）</button>
+        <button class="btn btn-ghost btn-sm" id="dbgClose">返回主页面</button>
+      </div>
+    </div>
+    <div class="dbg-grid" id="dbgGrid"></div>
+    <div class="dbg-total" id="dbgTotal"></div>
+    <div class="dbg-note">计分口径：按实测值落入哪一档直接取档位分，连续取档不叠加扣分；修正项只对已得档位分扣减、不额外加分，维度合计下限截断为 0；综合教态得分 = (S + I + L + T) / 4，训练改进度不计入总分。等级：优秀 ≥85 / 良好 ≥70 / 合格 ≥60 / 待改进 &lt;60。</div>
+  </div>
+</div>
+
+<script src="js/pet.js"></script>
+<script src="js/charts.js"></script>
+<script src="js/shell.js"></script>
 </body>
 </html>
